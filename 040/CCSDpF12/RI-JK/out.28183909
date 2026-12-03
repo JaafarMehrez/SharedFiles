@@ -1,0 +1,3854 @@
+Starting run at: Tue 01 Dec 2026 12:49:01 AM EST
+ **********************************************************************
+                          MRCC program system
+ **********************************************************************
+ 
+                              Written by
+     Mihaly Kallay, Peter R. Nagy, David Mester, Laszlo Gyevi-Nagy,
+        Jozsef Csoka, P. Bernat Szabo, Zoltan Rolik, Gyula Samu,
+      Bence Hegely, Bence Ladoczki, Klara Petrov, Jozsef Csontos,
+     Adam Ganyecz, Istvan Ladjanszki, Lorant Szegedy, Mate Farkas,
+          Pal D. Mezei, Reka A. Horvath, and Balazs D. Lorincz
+ 
+        Department of Physical Chemistry and Materials Science
+            Budapest University of Technology and Economics
+                  Budapest P.O.Box 91, H-1521 Hungary
+ 
+                              www.mrcc.hu
+ 
+                            Version: 26.1.3
+
+ ************************ 2026-12-01 00:49:01 *************************
+ Executing minp...
+
+ Reading input from MINP...
+ 
+ Input file:
+ 
+basis=d-aug-cc-pwCV5Z
+dfbasis_scf=aug-cc-pV5Z-RI-JK
+dfbasis_cab=aug-cc-pV5Z-RI-JK
+dfbasis_cor=none
+#iface=cfour
+uncontract=off
+calc=CCSD(F12*)
+ccprog=mrcc
+mem=20GB
+core=corr
+itol=18
+scftol=12
+cctol=10
+ccmaxit=999
+scfmaxit=9999
+scfiguess=ao
+scftype=UHF
+#rohftype=semicanonical
+rest=2
+charge=+0
+mult=3
+refdet=serialno
+1-3
+4,5
+
+symm=4
+occ=2,0,0,0,0,1,1,1/2,0,0,0,0,0,0,1
+geom
+O
+
+#Li 1 R
+#R=3.065
+
+#unit=angstroms
+
+tprint=0.01
+verbosity=3
+#nstate=4
+ 
+ 
+ Checking keyword combinations...
+ 
+ Keywords:
+ 
+ active=none
+ agrid=ld0006-ld0590
+ agrid_pssp=ld0006-ld0194
+ agrid_pssp_sm=ld0006-ld0074
+ ao_trunc=off
+ ao_trunc_tol=1e-4
+ basis=d-aug-cc-pwcv5z
+ basis_sm=d-aug-cc-pwcv5z
+ basopt=off
+ bfbasis=none
+ bfgsmem=10
+ bfgstol=1.0d-3
+ bfgscimem=5
+ boysalg=jacobi
+ bpcompo=0.985
+ bpcompv=0.98
+ bpdfo=0.985
+ bpocc=0.985
+ bppdo=0.985
+ bppdv=0.98
+ bpedo=0.985
+ bpedv=0.98
+ bp_subsyso=0.95
+ bp_subsysv=0.95
+ cabscorr=off
+ cabsdom=bpsmall
+ cabsdual=off
+ calc=ccsd-f12
+ ccmaxit=999
+ ccprog=mrcc
+ ccsdalg=disk
+ ccsdmkl=seq
+ ccsdrest=off
+ ccsdthreads=2
+ cctol=10
+ charge=+0
+ cialg=disk
+ ciguess=off
+ cmpgrp=auto
+ codegen=on
+ comprest=off
+ coord_sys=ric
+ core=corr
+ corembed=off
+ csapprox=off
+ cvs=off
+ dboc=off
+ deltaf12=off
+ delocsomofact=
+ dendec=cholesky
+ dens=0
+ denscorr=0
+ dfalg=lineq
+ dfbasis_cab=aug-cc-pv5z-ri-jk
+ dfbasis_cor=auto
+ dfbasis_scf=aug-cc-pv5z-ri-jk
+ dfbasis_scf_sm=auto
+ dfintran=drpa
+ df_trunc=off
+ df_trunc_corr=off
+ df_trunc_corr_tol=5e-4
+ df_trunc_tol=5e-4
+ dft=off
+ dhexc=adc(2)
+ diag=david
+ docc=
+ domrad=10.d0
+ drpaalg=fit
+ dual=on
+ dual_df=off
+ dyson=off
+ ecp=auto
+ edisp=off
+ edisp_embed=off
+ embed=off
+ epairestfact=off
+ epairscale=1.d0
+ etemp=300
+ epert=none
+ eps=
+ espcharge=off
+ excrad=0.d0
+ excrad_f12=0.d0
+ excrad_fin=0.000000000D+00
+ fastdbbsc=v2
+ fitting=coulomb
+ fmm=off
+ fmmord=8
+ fnonorb=
+ freq=off
+ gamma=1.d0
+ gauss=spher
+ geom=zmat
+ gopt=off
+ ghost=none
+ gtol=7
+ grdens=off
+ grid=auto
+ grid_sm=auto
+ gridbatch_cos=2000
+ grtol=10
+ guido_ct=off
+ hamilton=nonrel
+ hl_scfalg=direct
+ iface=none
+ incore=off
+ intalg=os
+ ip_ea=off
+ itol=18
+ laptol=1.d-2
+ lccoporder=trffirst
+ lcorthr=normal
+ lccrest=off
+ ldfgrad_tol=8
+ lmp2dens=on
+ lnoepso=1e-6
+ lnoepsv=1e-7
+ localcc=off
+ localcorrsymm=off
+ locintrf=disk
+ mact=
+ maxact=off
+ maxdim=200
+ maxex=0
+ maxmicroit=100
+ mcscfiguess=hf
+ mem=20gb
+ mmprog=
+ molden=on
+ mp2ongrid=off
+ mpitasks=1
+ mulmet=0
+ mult=3
+ nab=off
+ nacto=0
+ nactv=0
+ naf_amp=3.16d-3
+ naf_cor=off
+ naf_f12=off
+ naf_scf=off
+ nafalg=albe
+ nafdens=off
+ naftyp=
+ nchol=auto
+ ndeps=1e-3
+ nevpt=
+ nstate=1
+ nsing=0
+ nto=off
+ ntrip=0
+ num_grad=off
+ occ=2,0,0,0,0,1,1,1/2,0,0,0,0,0,0,1
+ occri=off
+ oniom=off
+ oniom_eechg=off
+ oniom_pcm=off
+ oniom_qcorr=off
+ optalg=
+ optmaxit=50
+ optetol=1e-6
+ optex=0
+ optgtol=1e-4
+ optstol=1e-3
+ orblocc=off
+ orbloce=off
+ orbloco=off
+ orblocv=off
+ orblocguess=cholesky
+ osveps=1e-3
+ ovirt=off
+ ovltol=1e-7
+ ovosnorb=80.0
+ pao_subsys_tol=1e-3
+ pao_tol=1e-3
+ pcm=off
+ popul=off
+ pressure=100000
+ pssp=off
+ ptfreq=0.0
+ ptthreads=2
+ qmreg=
+ qmmm=off
+ qro=off
+ qscf=off
+ redcost_exc=off
+ redcost_tddft=off
+ refdet=serialno
+ rest=2
+ rgrid=log3
+ rism=off
+ rohfcore=semicanonical
+ rohftype=semicanonical
+ scfalg=direct
+ scf_conv=auto
+ scfdamp=0.0d0
+ scfdamp_mode=off
+ scfdamp_end=9999
+ scfdamp_dampstep=0.d0
+ scfdamp_dtol=0.0d0
+ scfdamp_maxfact=0.0d0
+ scfdamp_minfact=0.0d0
+ scfdiis=on
+ scfdiis_dtol=0.0d0
+ scfdiis_end=9999
+ scfdiis_start=2
+ scfdiis_step=1
+ scfdiis_watch=off
+ scfdiis_wrange=10
+ scfdiis_wlimit=5
+ scfdiis_delmax=2
+ scfdtol=13
+ scfext=10
+ scfguessdens=
+ scfiguess=ao
+ scfloc=off
+ scflshift=0.20
+ scflshift_end=8
+ scflshift_dtol=0.0
+ scflshift_gaptol=0.20
+ scfmaxit=9999
+ scftype=uhf
+ scftype_low=uhf
+ scftype_high=uhf
+ scftol=12
+ scspe=1.d0
+ scsph=1.d0
+ scsps=1.2d0
+ scsps_t=1.2d0
+ scspt=0.33333333333333
+ scspt_t=0.33333333333333
+ scspv=1.d0
+ spairtol=1e-4
+ sqmprog=
+ subminp=top
+ subsys_bopu=on
+ symm=4
+ talg=occ
+ temp=298.15
+ test=off
+ tfunc=off
+ theodore=off
+ tlmo=0.999
+ tpao=0.94
+ tprint=0.01
+ uncontract=off
+ unit=angs
+ usedisk=2
+ verbosity=3
+ wpairtol=0.100000000E-05
+
+ ************************ 2026-12-01 00:49:02 *************************
+ Executing integ...
+
+ Allocation of 20.0 Gbytes of memory...
+ 
+ Number of atoms:                  1
+ Charge:                           0
+ Number of electrons:              8
+ Number of core electrons:         2
+ Spin multiplicity:                3
+ 
+                 Cartesian coordinates [bohr]      Atomic mass [AMU]  Z
+   1  O     0.00000000    0.00000000    0.00000000    15.994915       8
+ 
+ This molecule is a spherical top.
+ 
+ Rotational constants [cm-1]: 
+
+ 
+ Point group: Oh  
+ Computational point group: D2h 
+ 
+ Cartesian coordinates in standard orientation [bohr]
+   1  O     0.00000000    0.00000000    0.00000000
+ 
+ Nuclear repulsion energy [au]:          0.000000000000
+ 
+ 
+ Basis set information:
+ 
+ Maximum angular momentum: i
+ Maximum number of contracted Gaussians:   16
+ Maximum number of primitive Gaussians:    20
+ Spherical harmonic GTOs are used.
+ 
+ 
+ Conventional basis set:
+ 
+   1  O  d-aug-cc-pwcv5z [ 20s 14p 9d 7f 5g 3h | 12s 11p 9d 7f 5g 3h ]
+ 
+ Basis functions:
+            1             2             3             4             5             6             7             8             9            10
+    0    1O1s          1O2s          1O3s          1O4s          1O5s          1O6s          1O7s          1O8s          1O9s          1O10s     
+    1    1O11s         1O12s         1O1pz         1O1py         1O1px         1O2pz         1O2py         1O2px         1O3pz         1O3py     
+    2    1O3px         1O4pz         1O4py         1O4px         1O5pz         1O5py         1O5px         1O6pz         1O6py         1O6px     
+    3    1O7pz         1O7py         1O7px         1O8pz         1O8py         1O8px         1O9pz         1O9py         1O9px         1O10pz    
+    4    1O10py        1O10px        1O11pz        1O11py        1O11px        1O1d-2        1O1d-1        1O1d0         1O1d+1        1O1d+2    
+    5    1O2d-2        1O2d-1        1O2d0         1O2d+1        1O2d+2        1O3d-2        1O3d-1        1O3d0         1O3d+1        1O3d+2    
+    6    1O4d-2        1O4d-1        1O4d0         1O4d+1        1O4d+2        1O5d-2        1O5d-1        1O5d0         1O5d+1        1O5d+2    
+    7    1O6d-2        1O6d-1        1O6d0         1O6d+1        1O6d+2        1O7d-2        1O7d-1        1O7d0         1O7d+1        1O7d+2    
+    8    1O8d-2        1O8d-1        1O8d0         1O8d+1        1O8d+2        1O9d-2        1O9d-1        1O9d0         1O9d+1        1O9d+2    
+    9    1O1f-3        1O1f-2        1O1f-1        1O1f0         1O1f+1        1O1f+2        1O1f+3        1O2f-3        1O2f-2        1O2f-1    
+   10    1O2f0         1O2f+1        1O2f+2        1O2f+3        1O3f-3        1O3f-2        1O3f-1        1O3f0         1O3f+1        1O3f+2    
+   11    1O3f+3        1O4f-3        1O4f-2        1O4f-1        1O4f0         1O4f+1        1O4f+2        1O4f+3        1O5f-3        1O5f-2    
+   12    1O5f-1        1O5f0         1O5f+1        1O5f+2        1O5f+3        1O6f-3        1O6f-2        1O6f-1        1O6f0         1O6f+1    
+   13    1O6f+2        1O6f+3        1O7f-3        1O7f-2        1O7f-1        1O7f0         1O7f+1        1O7f+2        1O7f+3        1O1g-4    
+   14    1O1g-3        1O1g-2        1O1g-1        1O1g0         1O1g+1        1O1g+2        1O1g+3        1O1g+4        1O2g-4        1O2g-3    
+   15    1O2g-2        1O2g-1        1O2g0         1O2g+1        1O2g+2        1O2g+3        1O2g+4        1O3g-4        1O3g-3        1O3g-2    
+   16    1O3g-1        1O3g0         1O3g+1        1O3g+2        1O3g+3        1O3g+4        1O4g-4        1O4g-3        1O4g-2        1O4g-1    
+   17    1O4g0         1O4g+1        1O4g+2        1O4g+3        1O4g+4        1O5g-4        1O5g-3        1O5g-2        1O5g-1        1O5g0     
+   18    1O5g+1        1O5g+2        1O5g+3        1O5g+4        1O1h-5        1O1h-4        1O1h-3        1O1h-2        1O1h-1        1O1h0     
+   19    1O1h+1        1O1h+2        1O1h+3        1O1h+4        1O1h+5        1O2h-5        1O2h-4        1O2h-3        1O2h-2        1O2h-1    
+   20    1O2h0         1O2h+1        1O2h+2        1O2h+3        1O2h+4        1O2h+5        1O3h-5        1O3h-4        1O3h-3        1O3h-2    
+   21    1O3h-1        1O3h0         1O3h+1        1O3h+2        1O3h+3        1O3h+4        1O3h+5    
+ 
+ Maximum number of basis functions per shell:   49
+ Total number of basis functions:    217
+ 
+ 
+ Fitting basis set for the SCF calculation:
+ 
+   1  O  aug-cc-pv5z-ri-jk [ 11s 8p 6d 5f 4g 3h 2i | 11s 8p 6d 5f 4g 3h 2i ]
+ 
+ Basis functions:
+            1             2             3             4             5             6             7             8             9            10
+    0    1O1s          1O2s          1O3s          1O4s          1O5s          1O6s          1O7s          1O8s          1O9s          1O10s     
+    1    1O11s         1O1pz         1O1py         1O1px         1O2pz         1O2py         1O2px         1O3pz         1O3py         1O3px     
+    2    1O4pz         1O4py         1O4px         1O5pz         1O5py         1O5px         1O6pz         1O6py         1O6px         1O7pz     
+    3    1O7py         1O7px         1O8pz         1O8py         1O8px         1O1d-2        1O1d-1        1O1d0         1O1d+1        1O1d+2    
+    4    1O2d-2        1O2d-1        1O2d0         1O2d+1        1O2d+2        1O3d-2        1O3d-1        1O3d0         1O3d+1        1O3d+2    
+    5    1O4d-2        1O4d-1        1O4d0         1O4d+1        1O4d+2        1O5d-2        1O5d-1        1O5d0         1O5d+1        1O5d+2    
+    6    1O6d-2        1O6d-1        1O6d0         1O6d+1        1O6d+2        1O1f-3        1O1f-2        1O1f-1        1O1f0         1O1f+1    
+    7    1O1f+2        1O1f+3        1O2f-3        1O2f-2        1O2f-1        1O2f0         1O2f+1        1O2f+2        1O2f+3        1O3f-3    
+    8    1O3f-2        1O3f-1        1O3f0         1O3f+1        1O3f+2        1O3f+3        1O4f-3        1O4f-2        1O4f-1        1O4f0     
+    9    1O4f+1        1O4f+2        1O4f+3        1O5f-3        1O5f-2        1O5f-1        1O5f0         1O5f+1        1O5f+2        1O5f+3    
+   10    1O1g-4        1O1g-3        1O1g-2        1O1g-1        1O1g0         1O1g+1        1O1g+2        1O1g+3        1O1g+4        1O2g-4    
+   11    1O2g-3        1O2g-2        1O2g-1        1O2g0         1O2g+1        1O2g+2        1O2g+3        1O2g+4        1O3g-4        1O3g-3    
+   12    1O3g-2        1O3g-1        1O3g0         1O3g+1        1O3g+2        1O3g+3        1O3g+4        1O4g-4        1O4g-3        1O4g-2    
+   13    1O4g-1        1O4g0         1O4g+1        1O4g+2        1O4g+3        1O4g+4        1O1h-5        1O1h-4        1O1h-3        1O1h-2    
+   14    1O1h-1        1O1h0         1O1h+1        1O1h+2        1O1h+3        1O1h+4        1O1h+5        1O2h-5        1O2h-4        1O2h-3    
+   15    1O2h-2        1O2h-1        1O2h0         1O2h+1        1O2h+2        1O2h+3        1O2h+4        1O2h+5        1O3h-5        1O3h-4    
+   16    1O3h-3        1O3h-2        1O3h-1        1O3h0         1O3h+1        1O3h+2        1O3h+3        1O3h+4        1O3h+5        1O1i-6    
+   17    1O1i-5        1O1i-4        1O1i-3        1O1i-2        1O1i-1        1O1i0         1O1i+1        1O1i+2        1O1i+3        1O1i+4    
+   18    1O1i+5        1O1i+6        1O2i-6        1O2i-5        1O2i-4        1O2i-3        1O2i-2        1O2i-1        1O2i0         1O2i+1    
+   19    1O2i+2        1O2i+3        1O2i+4        1O2i+5        1O2i+6    
+ 
+ Maximum number of basis functions per shell:   49
+ Total number of basis functions:    195
+ 
+ 
+ The AO basis set is larger than the fitting basis!
+ 
+ Fitting basis set for the correlation calculation:
+ 
+   1  O  d-aug-cc-pwcv5z-ri [ 16s 14p 13d 11f 8g 6h 3i | 16s 14p 13d 11f 8g 6h 3i ]
+ 
+ Basis functions:
+            1             2             3             4             5             6             7             8             9            10
+    0    1O1s          1O2s          1O3s          1O4s          1O5s          1O6s          1O7s          1O8s          1O9s          1O10s     
+    1    1O11s         1O12s         1O13s         1O14s         1O15s         1O16s         1O1pz         1O1py         1O1px         1O2pz     
+    2    1O2py         1O2px         1O3pz         1O3py         1O3px         1O4pz         1O4py         1O4px         1O5pz         1O5py     
+    3    1O5px         1O6pz         1O6py         1O6px         1O7pz         1O7py         1O7px         1O8pz         1O8py         1O8px     
+    4    1O9pz         1O9py         1O9px         1O10pz        1O10py        1O10px        1O11pz        1O11py        1O11px        1O12pz    
+    5    1O12py        1O12px        1O13pz        1O13py        1O13px        1O14pz        1O14py        1O14px        1O1d-2        1O1d-1    
+    6    1O1d0         1O1d+1        1O1d+2        1O2d-2        1O2d-1        1O2d0         1O2d+1        1O2d+2        1O3d-2        1O3d-1    
+    7    1O3d0         1O3d+1        1O3d+2        1O4d-2        1O4d-1        1O4d0         1O4d+1        1O4d+2        1O5d-2        1O5d-1    
+    8    1O5d0         1O5d+1        1O5d+2        1O6d-2        1O6d-1        1O6d0         1O6d+1        1O6d+2        1O7d-2        1O7d-1    
+    9    1O7d0         1O7d+1        1O7d+2        1O8d-2        1O8d-1        1O8d0         1O8d+1        1O8d+2        1O9d-2        1O9d-1    
+   10    1O9d0         1O9d+1        1O9d+2        1O10d-2       1O10d-1       1O10d0        1O10d+1       1O10d+2       1O11d-2       1O11d-1   
+   11    1O11d0        1O11d+1       1O11d+2       1O12d-2       1O12d-1       1O12d0        1O12d+1       1O12d+2       1O13d-2       1O13d-1   
+   12    1O13d0        1O13d+1       1O13d+2       1O1f-3        1O1f-2        1O1f-1        1O1f0         1O1f+1        1O1f+2        1O1f+3    
+   13    1O2f-3        1O2f-2        1O2f-1        1O2f0         1O2f+1        1O2f+2        1O2f+3        1O3f-3        1O3f-2        1O3f-1    
+   14    1O3f0         1O3f+1        1O3f+2        1O3f+3        1O4f-3        1O4f-2        1O4f-1        1O4f0         1O4f+1        1O4f+2    
+   15    1O4f+3        1O5f-3        1O5f-2        1O5f-1        1O5f0         1O5f+1        1O5f+2        1O5f+3        1O6f-3        1O6f-2    
+   16    1O6f-1        1O6f0         1O6f+1        1O6f+2        1O6f+3        1O7f-3        1O7f-2        1O7f-1        1O7f0         1O7f+1    
+   17    1O7f+2        1O7f+3        1O8f-3        1O8f-2        1O8f-1        1O8f0         1O8f+1        1O8f+2        1O8f+3        1O9f-3    
+   18    1O9f-2        1O9f-1        1O9f0         1O9f+1        1O9f+2        1O9f+3        1O10f-3       1O10f-2       1O10f-1       1O10f0    
+   19    1O10f+1       1O10f+2       1O10f+3       1O11f-3       1O11f-2       1O11f-1       1O11f0        1O11f+1       1O11f+2       1O11f+3   
+   20    1O1g-4        1O1g-3        1O1g-2        1O1g-1        1O1g0         1O1g+1        1O1g+2        1O1g+3        1O1g+4        1O2g-4    
+   21    1O2g-3        1O2g-2        1O2g-1        1O2g0         1O2g+1        1O2g+2        1O2g+3        1O2g+4        1O3g-4        1O3g-3    
+   22    1O3g-2        1O3g-1        1O3g0         1O3g+1        1O3g+2        1O3g+3        1O3g+4        1O4g-4        1O4g-3        1O4g-2    
+   23    1O4g-1        1O4g0         1O4g+1        1O4g+2        1O4g+3        1O4g+4        1O5g-4        1O5g-3        1O5g-2        1O5g-1    
+   24    1O5g0         1O5g+1        1O5g+2        1O5g+3        1O5g+4        1O6g-4        1O6g-3        1O6g-2        1O6g-1        1O6g0     
+   25    1O6g+1        1O6g+2        1O6g+3        1O6g+4        1O7g-4        1O7g-3        1O7g-2        1O7g-1        1O7g0         1O7g+1    
+   26    1O7g+2        1O7g+3        1O7g+4        1O8g-4        1O8g-3        1O8g-2        1O8g-1        1O8g0         1O8g+1        1O8g+2    
+   27    1O8g+3        1O8g+4        1O1h-5        1O1h-4        1O1h-3        1O1h-2        1O1h-1        1O1h0         1O1h+1        1O1h+2    
+   28    1O1h+3        1O1h+4        1O1h+5        1O2h-5        1O2h-4        1O2h-3        1O2h-2        1O2h-1        1O2h0         1O2h+1    
+   29    1O2h+2        1O2h+3        1O2h+4        1O2h+5        1O3h-5        1O3h-4        1O3h-3        1O3h-2        1O3h-1        1O3h0     
+   30    1O3h+1        1O3h+2        1O3h+3        1O3h+4        1O3h+5        1O4h-5        1O4h-4        1O4h-3        1O4h-2        1O4h-1    
+   31    1O4h0         1O4h+1        1O4h+2        1O4h+3        1O4h+4        1O4h+5        1O5h-5        1O5h-4        1O5h-3        1O5h-2    
+   32    1O5h-1        1O5h0         1O5h+1        1O5h+2        1O5h+3        1O5h+4        1O5h+5        1O6h-5        1O6h-4        1O6h-3    
+   33    1O6h-2        1O6h-1        1O6h0         1O6h+1        1O6h+2        1O6h+3        1O6h+4        1O6h+5        1O1i-6        1O1i-5    
+   34    1O1i-4        1O1i-3        1O1i-2        1O1i-1        1O1i0         1O1i+1        1O1i+2        1O1i+3        1O1i+4        1O1i+5    
+   35    1O1i+6        1O2i-6        1O2i-5        1O2i-4        1O2i-3        1O2i-2        1O2i-1        1O2i0         1O2i+1        1O2i+2    
+   36    1O2i+3        1O2i+4        1O2i+5        1O2i+6        1O3i-6        1O3i-5        1O3i-4        1O3i-3        1O3i-2        1O3i-1    
+   37    1O3i0         1O3i+1        1O3i+2        1O3i+3        1O3i+4        1O3i+5        1O3i+6    
+ 
+ Maximum number of basis functions per shell:   77
+ Total number of basis functions:    377
+ 
+ 
+ Character table for point group D2h:
+ 
+          E  C2z C2y C2x  i  Qxy Qxz Qyz 
+    Ag    1   1   1   1   1   1   1   1
+    B1g   1   1  -1  -1   1   1  -1  -1
+    B2g   1  -1   1  -1   1  -1   1  -1
+    B3g   1  -1  -1   1   1  -1  -1   1
+    Au    1   1   1   1  -1  -1  -1  -1
+    B1u   1   1  -1  -1  -1  -1   1   1
+    B2u   1  -1   1  -1  -1   1  -1   1
+    B3u   1  -1  -1   1  -1   1   1  -1
+ 
+ Number of basis functions per irrep:
+    Ag     45
+    B1g    19
+    B2g    19
+    B3g    19
+    Au     13
+    B1u    34
+    B2u    34
+    B3u    34
+ 
+ 
+ Calculation of overlap integrals...
+ CPU time [min]:     0.014                   Wall time [min]:     0.017
+ 
+ Calculation of the square root of the overlap matrix...
+ Minimum eigenvalue of the overlap matrix: 0.547056E-05
+ CPU time [min]:     0.015                   Wall time [min]:     0.017
+ 
+ Calculation of kinetic energy integrals...
+ CPU time [min]:     0.015                   Wall time [min]:     0.017
+ Calculation of nuclear attraction integrals...
+ CPU time [min]:     0.016                   Wall time [min]:     0.018
+ 
+ Calculation of prescreening integrals...
+ Memory requirement   0.315 GB/thread, 322.313 MB/thread,   1.259 GB total
+ CPU time [min]:     0.050                   Wall time [min]:     0.046
+ 
+ Calculation of two-center Coulomb integrals...
+   3% done.
+  26% done.
+  49% done.
+  75% done.
+ 100% done.
+ CPU time [min]:     0.053                   Wall time [min]:     0.047
+ 
+ Cholesky decomposition of the two-center matrix...
+ Reciprocal of the condition number:  0.537909E-03
+ CPU time [min]:     0.053                   Wall time [min]:     0.048
+ 
+
+ ************************ 2026-12-01 00:49:08 *************************
+ Executing scf...
+
+ @scfsetup: integrals calculated directly
+            mrcc/integ direct run
+ @scfsetup: calc on blockdiagonal matrices
+            using symmetry adapted basis
+ @scfsetup: diis switched on
+ @scfsetup: number of steps to extrapolate from  10
+ @scfsetup: tolerance in energy deviation    0.100000E-11
+            tolerance in density deviation    0.100000E-12
+ @scfsetup: maximum number of iterations:9999
+ @scfsetup: unrestricted hf calc
+ @scfsetup: starting scf from diagonal ao guess
+ @scfsetup: occupation set:
+            by user in MINP
+ @scfsetup: the forced occupation is
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ @scfsetup: Parameter-set for SCF acceleration: normal
+ @scfsetup: diis runs from iteration:   2
+ @scfsetup: diis runs to iteration:9999
+ @scfsetup: diis runs in every iteration
+ @scfsetup: diiswatch is disabled                   
+ @scfsetup: diis dtol criteria to switch on:      0.0000E+00
+           (or the iteration number below is reached)
+ @scfsetup: static damping scheme
+            iteration step criteria to turn damping off: 3
+ @scfsetup: dynamic level shifting
+            tolarance in HOMO-LUMO gap:  0.200
+            tolarance in density deviation:     0.0000E+00
+            iteration step criteria to turn level shifting off: 8
+ Allocation of 20.0 Gbytes of memory...
+ ======================================================================
+ ITERATION STEP   1
+ CPU time [min]:     0.006                   Wall time [min]:     0.009
+ 
+
+ SCF control                  : initial
+ Damping factor/level shift   : 0.000/0.200
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Calculation of two-electron integrals...
+   3% done.
+  17% done.
+  52% done.
+ 100% done.
+ Gradient norm:      0.0000E+00
+ RMS of alpha [F,P] :                                  6.85985369692153
+ RMS of beta  [F,P] :                                  7.14180886386893
+ RMS of alpha difference density:                      0.13697940477931
+ RMS of beta  difference density:                      0.14689700729227
+ Gap [au]:  0.00000000
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP   1 IS       1679.6656400217168539 [AU]
+ ======================================================================
+ ITERATION STEP   2
+ CPU time [min]:     0.083                   Wall time [min]:     0.075
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.200
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.151                   Wall time [min]:     0.097
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.151                   Wall time [min]:     0.097
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.158                   Wall time [min]:     0.099
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.158                   Wall time [min]:     0.099
+ 
+ Gradient norm:      9.2997E+00
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.07311305617674
+ RMS of beta  [F,P] :                                  0.00795770236433
+ RMS of alpha difference density:                      0.27337783363763
+ RMS of beta  difference density:                      0.20444669494561
+ Gap [au]:  0.10759362
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP   2 IS         -9.7917450483639072 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+        1            1.6895E+03         9.8291E+00      -9.2997E+00
+        2            9.7917E+00         1.0000E-13      -9.2997E+00
+ Warning! The gradient goes uphill (with respect to previous step).
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP   3
+ CPU time [min]:     0.159                   Wall time [min]:     0.099
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.200
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.166                   Wall time [min]:     0.101
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.167                   Wall time [min]:     0.101
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.173                   Wall time [min]:     0.103
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.173                   Wall time [min]:     0.103
+ 
+ Gradient norm:      7.1599E+00
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.10292390940164
+ RMS of beta  [F,P] :                                  0.11296603092356
+ RMS of alpha difference density:                      0.07487532197089
+ RMS of beta  difference density:                      0.04609148101496
+ Gap [au]:  0.22706324
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP   3 IS        -67.0727505861479187 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+        2            5.7281E+01        -7.9277E-02       2.1398E+00
+ Warning! The DIIS error goes uphill (with respect to previous step).
+ Warning! The DIIS error goes uphill (with respect to step   2 ).
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP   4
+ CPU time [min]:     0.175                   Wall time [min]:     0.103
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.182                   Wall time [min]:     0.105
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.182                   Wall time [min]:     0.105
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.188                   Wall time [min]:     0.107
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.188                   Wall time [min]:     0.107
+ 
+ Gradient norm:      5.1419E+00
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.07980329068298
+ RMS of beta  [F,P] :                                  0.08771062845366
+ RMS of alpha difference density:                      0.10148467701083
+ RMS of beta  difference density:                      0.06204351854544
+ Gap [au]:  0.60375201
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP   4 IS        -69.5372672852221285 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+        3            2.4645E+00         3.4240E-02       2.0180E+00
+        2            5.9746E+01        -4.5037E-02      -5.1419E+00
+ Warning! The DIIS error goes uphill (with respect to step   2 ).
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP   5
+ CPU time [min]:     0.190                   Wall time [min]:     0.107
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.197                   Wall time [min]:     0.109
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.197                   Wall time [min]:     0.109
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.203                   Wall time [min]:     0.111
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.203                   Wall time [min]:     0.111
+ 
+ Gradient norm:      2.5116E+00
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.03639804352344
+ RMS of beta  [F,P] :                                  0.03974179098744
+ RMS of alpha difference density:                      0.04264040205061
+ RMS of beta  difference density:                      0.02549705555477
+ Gap [au]:  0.63189756
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP   5 IS        -73.3477531695084508 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+        4            3.8105E+00         6.4691E-02       2.6303E+00
+        5            6.3556E+01         1.9654E-02      -2.5116E+00
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP   6
+ CPU time [min]:     0.205                   Wall time [min]:     0.111
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.212                   Wall time [min]:     0.113
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.212                   Wall time [min]:     0.113
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.218                   Wall time [min]:     0.115
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.219                   Wall time [min]:     0.115
+ 
+ Gradient norm:      3.0915E-01
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00394291339142
+ RMS of beta  [F,P] :                                  0.00449947070518
+ RMS of alpha difference density:                      0.00445108716409
+ RMS of beta  difference density:                      0.00325424110700
+ Gap [au]:  0.54508637
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP   6 IS        -74.7861781973464304 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+        5            1.4384E+00         4.7908E-02       2.2025E+00
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP   7
+ CPU time [min]:     0.220                   Wall time [min]:     0.115
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.227                   Wall time [min]:     0.117
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.227                   Wall time [min]:     0.117
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.234                   Wall time [min]:     0.119
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.234                   Wall time [min]:     0.119
+ 
+ Gradient norm:      3.4213E-02
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00022732198346
+ RMS of beta  [F,P] :                                  0.00029780397128
+ RMS of alpha difference density:                      0.00033266712352
+ RMS of beta  difference density:                      0.00037032765162
+ Gap [au]:  0.55424060
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP   7 IS        -74.8184811668727434 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+        6            3.2303E-02         5.6080E-03       2.7494E-01
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP   8
+ CPU time [min]:     0.235                   Wall time [min]:     0.119
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.242                   Wall time [min]:     0.121
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.242                   Wall time [min]:     0.121
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.249                   Wall time [min]:     0.123
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.249                   Wall time [min]:     0.123
+ 
+ Gradient norm:      7.1184E-03
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00003447135778
+ RMS of beta  [F,P] :                                  0.00005937475983
+ RMS of alpha difference density:                      0.00005337188788
+ RMS of beta  difference density:                      0.00009376863493
+ Gap [au]:  0.55273544
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP   8 IS        -74.8188272429588466 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+        7            3.4608E-04         3.0599E-04       2.7095E-02
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP   9
+ CPU time [min]:     0.250                   Wall time [min]:     0.123
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.258                   Wall time [min]:     0.125
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.258                   Wall time [min]:     0.125
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.264                   Wall time [min]:     0.127
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.264                   Wall time [min]:     0.127
+ 
+ Gradient norm:      1.3290E-03
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00000876265896
+ RMS of beta  [F,P] :                                  0.00001282674295
+ RMS of alpha difference density:                      0.00001219816203
+ RMS of beta  difference density:                      0.00001950598061
+ Gap [au]:  0.55233866
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP   9 IS        -74.8188438539338136 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+        8            1.6611E-05         5.3122E-05       5.7894E-03
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP  10
+ CPU time [min]:     0.271                   Wall time [min]:     0.129
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.279                   Wall time [min]:     0.131
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.279                   Wall time [min]:     0.131
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.286                   Wall time [min]:     0.133
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.286                   Wall time [min]:     0.133
+ 
+ Gradient norm:      4.5833E-04
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00000362082087
+ RMS of beta  [F,P] :                                  0.00000544018150
+ RMS of alpha difference density:                      0.00000768015252
+ RMS of beta  difference density:                      0.00000975279848
+ Gap [au]:  0.55212641
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP  10 IS        -74.8188445971143778 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+        9            7.4318E-07         8.9992E-06       8.7066E-04
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP  11
+ CPU time [min]:     0.287                   Wall time [min]:     0.133
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.294                   Wall time [min]:     0.135
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.294                   Wall time [min]:     0.135
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.301                   Wall time [min]:     0.137
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.301                   Wall time [min]:     0.137
+ 
+ Gradient norm:      1.6563E-04
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00000113863325
+ RMS of beta  [F,P] :                                  0.00000128713248
+ RMS of alpha difference density:                      0.00000172708652
+ RMS of beta  difference density:                      0.00000205577192
+ Gap [au]:  0.55212450
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP  11 IS        -74.8188447119408266 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+       10            1.1483E-07         4.8165E-06       2.9270E-04
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP  12
+ CPU time [min]:     0.302                   Wall time [min]:     0.137
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.310                   Wall time [min]:     0.139
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.310                   Wall time [min]:     0.139
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.316                   Wall time [min]:     0.141
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.316                   Wall time [min]:     0.141
+ 
+ Gradient norm:      2.1737E-05
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00000019605594
+ RMS of beta  [F,P] :                                  0.00000018712027
+ RMS of alpha difference density:                      0.00000029439821
+ RMS of beta  difference density:                      0.00000026103338
+ Gap [au]:  0.55212807
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP  12 IS        -74.8188447187861243 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+       11            6.8453E-09         1.4475E-06       1.4389E-04
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP  13
+ CPU time [min]:     0.317                   Wall time [min]:     0.141
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.334                   Wall time [min]:     0.158
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.334                   Wall time [min]:     0.158
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.341                   Wall time [min]:     0.160
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.341                   Wall time [min]:     0.160
+ 
+ Gradient norm:      1.6770E-06
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00000001775464
+ RMS of beta  [F,P] :                                  0.00000001950811
+ RMS of alpha difference density:                      0.00000003445413
+ RMS of beta  difference density:                      0.00000002455190
+ Gap [au]:  0.55212779
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP  13 IS        -74.8188447189278918 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+       12            1.4177E-10         2.4464E-07       2.0060E-05
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP  14
+ CPU time [min]:     0.342                   Wall time [min]:     0.160
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.349                   Wall time [min]:     0.162
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.349                   Wall time [min]:     0.162
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.356                   Wall time [min]:     0.164
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.356                   Wall time [min]:     0.164
+ 
+ Gradient norm:      4.0250E-07
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00000000292684
+ RMS of beta  [F,P] :                                  0.00000000403522
+ RMS of alpha difference density:                      0.00000000650221
+ RMS of beta  difference density:                      0.00000000605114
+ Gap [au]:  0.55212765
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP  14 IS        -74.8188447189293697 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+       13            1.4779E-12         2.1393E-08       1.2745E-06
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP  15
+ CPU time [min]:     0.357                   Wall time [min]:     0.164
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.364                   Wall time [min]:     0.166
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.364                   Wall time [min]:     0.166
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.371                   Wall time [min]:     0.168
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.371                   Wall time [min]:     0.168
+ 
+ Gradient norm:      6.7843E-08
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00000000070086
+ RMS of beta  [F,P] :                                  0.00000000077985
+ RMS of alpha difference density:                      0.00000000120166
+ RMS of beta  difference density:                      0.00000000082574
+ Gap [au]:  0.55212765
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP  15 IS        -74.8188447189293271 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+       14           -4.2633E-14         3.9364E-09       3.3466E-07
+ Warning! The energy goes uphill (with respect to previous step).
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP  16
+ CPU time [min]:     0.372                   Wall time [min]:     0.168
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.379                   Wall time [min]:     0.170
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.379                   Wall time [min]:     0.170
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.386                   Wall time [min]:     0.171
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.386                   Wall time [min]:     0.171
+ 
+ Gradient norm:      1.5148E-08
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00000000009586
+ RMS of beta  [F,P] :                                  0.00000000010085
+ RMS of alpha difference density:                      0.00000000017018
+ RMS of beta  difference density:                      0.00000000017074
+ Gap [au]:  0.55212765
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP  16 IS        -74.8188447189293697 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+       15            4.2633E-14         9.0937E-10       5.2695E-08
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP  17
+ CPU time [min]:     0.387                   Wall time [min]:     0.172
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.394                   Wall time [min]:     0.174
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.394                   Wall time [min]:     0.174
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.401                   Wall time [min]:     0.175
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.401                   Wall time [min]:     0.175
+ 
+ Gradient norm:      5.5347E-10
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00000000000366
+ RMS of beta  [F,P] :                                  0.00000000000290
+ RMS of alpha difference density:                      0.00000000000497
+ RMS of beta  difference density:                      0.00000000000792
+ Gap [au]:  0.55212765
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP  17 IS        -74.8188447189293981 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+       16            2.8422E-14         1.3447E-10       1.4594E-08
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP  18
+ CPU time [min]:     0.402                   Wall time [min]:     0.176
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.409                   Wall time [min]:     0.178
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.409                   Wall time [min]:     0.178
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.416                   Wall time [min]:     0.179
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.416                   Wall time [min]:     0.179
+ 
+ Gradient norm:      5.3594E-11
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00000000000049
+ RMS of beta  [F,P] :                                  0.00000000000055
+ RMS of alpha difference density:                      0.00000000000101
+ RMS of beta  difference density:                      0.00000000000064
+ Gap [au]:  0.55212765
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP  18 IS        -74.8188447189292987 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+       17           -9.9476E-14         3.9397E-12       4.9988E-10
+ Warning! The energy goes uphill (with respect to previous step).
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP  19
+ CPU time [min]:     0.417                   Wall time [min]:     0.180
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.425                   Wall time [min]:     0.182
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.425                   Wall time [min]:     0.182
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.431                   Wall time [min]:     0.183
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.431                   Wall time [min]:     0.183
+ 
+ Gradient norm:      1.0197E-11
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00000000000007
+ RMS of beta  [F,P] :                                  0.00000000000003
+ RMS of alpha difference density:                      0.00000000000020
+ RMS of beta  difference density:                      0.00000000000017
+ Gap [au]:  0.55212765
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP  19 IS        -74.8188447189293413 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+       18            4.2633E-14         6.5649E-13       4.3397E-11
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP  20
+ CPU time [min]:     0.432                   Wall time [min]:     0.184
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.440                   Wall time [min]:     0.186
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.440                   Wall time [min]:     0.186
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.446                   Wall time [min]:     0.187
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.446                   Wall time [min]:     0.187
+ 
+ Gradient norm:      9.0322E-12
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00000000000002
+ RMS of beta  [F,P] :                                  0.00000000000001
+ RMS of alpha difference density:                      0.00000000000003
+ RMS of beta  difference density:                      0.00000000000028
+ Gap [au]:  0.55212765
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP  20 IS        -74.8188447189293129 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+       19           -2.8422E-14         5.6033E-14       1.1646E-12
+ Warning! The energy goes uphill (with respect to previous step).
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP  21
+ CPU time [min]:     0.448                   Wall time [min]:     0.188
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.456                   Wall time [min]:     0.190
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.456                   Wall time [min]:     0.190
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.462                   Wall time [min]:     0.192
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.463                   Wall time [min]:     0.192
+ 
+ Gradient norm:      6.2148E-12
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00000000000002
+ RMS of beta  [F,P] :                                  0.00000000000000
+ RMS of alpha difference density:                      0.00000000000006
+ RMS of beta  difference density:                      0.00000000000016
+ Gap [au]:  0.55212765
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP  21 IS        -74.8188447189293413 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+       20            2.8422E-14        -2.3826E-15       2.8174E-12
+ Warning! The DIIS error goes uphill (with respect to previous step).
+ Warning! The DIIS error goes uphill (with respect to step  20 ).
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP  22
+ CPU time [min]:     0.464                   Wall time [min]:     0.192
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.471                   Wall time [min]:     0.194
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.471                   Wall time [min]:     0.194
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.478                   Wall time [min]:     0.195
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.478                   Wall time [min]:     0.195
+ 
+ Gradient norm:      5.8565E-12
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00000000000003
+ RMS of beta  [F,P] :                                  0.00000000000000
+ RMS of alpha difference density:                      0.00000000000007
+ RMS of beta  difference density:                      0.00000000000015
+ Gap [au]:  0.55212765
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP  22 IS        -74.8188447189294266 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+       21            8.5265E-14        -3.0369E-15       3.5830E-13
+       20            1.1369E-13        -5.4195E-15      -5.8565E-12
+ Warning! The DIIS error goes uphill (with respect to previous step).
+ Warning! The DIIS error goes uphill (with respect to step  20 ).
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP  23
+ CPU time [min]:     0.479                   Wall time [min]:     0.196
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.486                   Wall time [min]:     0.198
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.486                   Wall time [min]:     0.198
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.493                   Wall time [min]:     0.199
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.493                   Wall time [min]:     0.199
+ 
+ Gradient norm:      4.7435E-12
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00000000000002
+ RMS of beta  [F,P] :                                  0.00000000000000
+ RMS of alpha difference density:                      0.00000000000016
+ RMS of beta  difference density:                      0.00000000000008
+ Gap [au]:  0.55212765
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP  23 IS        -74.8188447189294124 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+       22           -1.4211E-14         7.9864E-15       1.1131E-12
+       23            9.9476E-14         2.5669E-15      -4.7435E-12
+ Warning! The energy goes uphill (with respect to previous step).
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP  24
+ CPU time [min]:     0.494                   Wall time [min]:     0.200
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.501                   Wall time [min]:     0.202
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.501                   Wall time [min]:     0.202
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.508                   Wall time [min]:     0.203
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.508                   Wall time [min]:     0.203
+ 
+ Gradient norm:      6.7723E-12
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00000000000003
+ RMS of beta  [F,P] :                                  0.00000000000000
+ RMS of alpha difference density:                      0.00000000000026
+ RMS of beta  difference density:                      0.00000000000021
+ Gap [au]:  0.55212765
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP  24 IS        -74.8188447189293839 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+       23           -2.8422E-14        -1.3053E-14      -2.0289E-12
+ Warning! The energy goes uphill (with respect to previous step).
+ Warning! The DIIS error goes uphill (with respect to previous step).
+ Warning! The DIIS error goes uphill (with respect to step  23 ).
+ Warning! The gradient goes uphill (with respect to previous step).
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP  25
+ CPU time [min]:     0.509                   Wall time [min]:     0.204
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.516                   Wall time [min]:     0.206
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.516                   Wall time [min]:     0.206
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.523                   Wall time [min]:     0.207
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.523                   Wall time [min]:     0.207
+ 
+ Gradient norm:      9.0983E-12
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00000000000008
+ RMS of beta  [F,P] :                                  0.00000000000000
+ RMS of alpha difference density:                      0.00000000000034
+ RMS of beta  difference density:                      0.00000000000033
+ Gap [au]:  0.55212765
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP  25 IS        -74.8188447189293981 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+       24            1.4211E-14        -4.8145E-14      -2.3260E-12
+       23           -1.4211E-14        -6.1198E-14      -9.0983E-12
+ Warning! The DIIS error goes uphill (with respect to previous step).
+ Warning! The DIIS error goes uphill (with respect to step  23 ).
+ Warning! The gradient goes uphill (with respect to previous step).
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP  26
+ CPU time [min]:     0.524                   Wall time [min]:     0.208
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.531                   Wall time [min]:     0.209
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.531                   Wall time [min]:     0.209
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.538                   Wall time [min]:     0.211
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.538                   Wall time [min]:     0.211
+ 
+ Gradient norm:      7.9544E-12
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00000000000004
+ RMS of beta  [F,P] :                                  0.00000000000000
+ RMS of alpha difference density:                      0.00000000000010
+ RMS of beta  difference density:                      0.00000000000021
+ Gap [au]:  0.55212765
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP  26 IS        -74.8188447189292845 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+       25           -1.1369E-13         4.2876E-14       1.1439E-12
+       23           -1.2790E-13        -1.8322E-14      -7.9544E-12
+ Warning! The energy goes uphill (with respect to previous step).
+ Warning! The DIIS error goes uphill (with respect to step  23 ).
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ ITERATION STEP  27
+ CPU time [min]:     0.539                   Wall time [min]:     0.211
+ 
+
+ SCF control                  : diis
+ Damping factor/level shift   : 0.000/0.000
+ DIIS [start/end/frequency]   :   2 /*** /  1
+
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.547                   Wall time [min]:     0.213
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.547                   Wall time [min]:     0.213
+ 
+ Constructing beta Fock-matrix...
+ 
+ Second step of Coulomb + first step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.553                   Wall time [min]:     0.215
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.553                   Wall time [min]:     0.215
+ 
+ Gradient norm:      7.1053E-12
+ DIIS is running in this iteration step.
+ RMS of alpha [F,P] :                                  0.00000000000002
+ RMS of beta  [F,P] :                                  0.00000000000000
+ RMS of alpha difference density:                      0.00000000000004
+ RMS of beta  difference density:                      0.00000000000009
+ Gap [au]:  0.55212765
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***HARTREE-FOCK ENERGY IN STEP  27 IS        -74.8188447189294124 [AU]
+ 
+ Step comparison  Energy Drift [au]  DIIS error drift  Gradient drift
+       26            1.2790E-13         2.1310E-14       8.4909E-13
+       27            0.0000E+00         2.9883E-15      -7.1053E-12
+ Warning! The gradient goes uphill (with respect to step   1 ).
+ ======================================================================
+ 
+ SUCCESS...
+ THE SCF ITERATION HAS CONVERGED!
+ 
+                   Ag  B1g B2g B3g Au  B1u B2u B3u 
+ FINAL ALPHA OCC:   2   0   0   0   0   1   1   1
+ FINAL BETA  OCC:   2   0   0   0   0   0   0   1
+ 
+ ***FINAL HARTREE-FOCK ENERGY:        -74.8188447189294124 [AU]
+ 
+ Expectation value of S^2:  2.0094
+ Average multiplicity:      3.0062
+ 
+ Orbital energies [au]:
+      Irrep         Alpha          Beta
+    1   Ag       -20.707548     -20.629267
+    2   Ag        -1.418313      -1.075574
+    3   B3u       -0.611627      -0.521694
+ 
+    4   B2u       -0.711066       0.075756
+    5   B1u       -0.711066       0.075756
+ 
+    6   B2u        0.034621       0.030434
+    7   B1u        0.034621       0.030434
+    8   B3u        0.035822       0.036015
+    9   Ag         0.036479       0.038103
+   10   B2u        0.147466       0.196188
+   11   B1u        0.147466       0.196188
+   12   Ag         0.151650       0.152359
+   13   B3g        0.151650       0.152359
+   14   B3u        0.153688       0.156218
+   15   B1g        0.153951       0.154138
+   16   B2g        0.153951       0.154138
+   17   Ag         0.154689       0.154750
+   18   Ag         0.206448       0.217486
+   19   B2u        0.384844       0.385396
+   20   B1u        0.384844       0.385396
+   21   Au         0.387788       0.388032
+   22   B3u        0.387788       0.388032
+   23   B1u        0.389560       0.389621
+   24   B2u        0.389560       0.389621
+   25   B3u        0.390156       0.390152
+   26   B3g        0.497669       0.512686
+   27   Ag         0.497669       0.512686
+   28   B1g        0.507924       0.514160
+   29   B2g        0.507924       0.514160
+   30   Ag         0.511505       0.514902
+   31   B1u        0.511566       0.602529
+   32   B2u        0.511566       0.602529
+   33   B3u        0.533972       0.546869
+   34   Ag         0.814605       0.854948
+   35   Ag         1.130417       1.132416
+   36   B3g        1.130417       1.132416
+   37   B1g        1.136156       1.137419
+   38   B2g        1.136156       1.137419
+   39   Ag         1.140298       1.141016
+   40   B3g        1.140298       1.141016
+   41   B2g        1.142802       1.143182
+   42   B1g        1.142802       1.143182
+   43   Ag         1.143640       1.143906
+   44   B2u        1.158518       1.168434
+   45   B1u        1.158518       1.168434
+   46   B3u        1.169289       1.175153
+   47   Au         1.169289       1.175153
+   48   B2u        1.175836       1.179185
+   49   B1u        1.175836       1.179185
+   50   B3u        1.178042       1.180526
+   51   Ag         1.293547       1.374178
+   52   B3g        1.293547       1.374178
+   53   B1g        1.323359       1.364984
+   54   B2g        1.323359       1.364984
+   55   Ag         1.334031       1.362766
+   56   B2u        1.617692       1.745340
+   57   B1u        1.617692       1.745340
+   58   B3u        1.667097       1.695693
+   59   B1u        2.722593       2.727501
+   60   B2u        2.722593       2.727501
+   61   B3u        2.731850       2.735483
+   62   Au         2.731850       2.735483
+   63   B2u        2.739043       2.741698
+   64   B1u        2.739043       2.741698
+   65   Au         2.744186       2.746142
+   66   B3u        2.744186       2.746142
+   67   B1u        2.747277       2.748811
+   68   B2u        2.747277       2.748811
+   69   B3u        2.748308       2.749701
+   70   Ag         2.840572       2.914329
+   71   B2u        2.959590       3.007819
+   72   B1u        2.959590       3.007819
+   73   Au         2.986723       3.018869
+   74   B3u        2.986723       3.018869
+   75   B1u        3.003314       3.025452
+   76   B2u        3.003314       3.025452
+   77   B3u        3.008908       3.027636
+   78   B3g        3.054919       3.070924
+   79   Ag         3.054919       3.070924
+   80   B1g        3.070794       3.082254
+   81   B2g        3.070794       3.082254
+   82   Ag         3.082308       3.090347
+   83   B3g        3.082308       3.090347
+   84   B2g        3.089290       3.095189
+   85   B1g        3.089290       3.095189
+   86   Ag         3.091631       3.096801
+   87   Ag         3.216829       3.366166
+   88   B3g        3.216829       3.366166
+   89   B1g        3.268011       3.353658
+   90   B2g        3.268011       3.353658
+   91   Ag         3.286056       3.350509
+   92   B1u        4.677637       4.801180
+   93   B2u        4.677637       4.801180
+   94   B3u        4.748574       4.784419
+   95   B1u        7.024852       7.046986
+   96   B2u        7.024852       7.046986
+   97   B3u        7.045513       7.062946
+   98   Au         7.045513       7.062946
+   99   B1u        7.061626       7.075404
+  100   B2u        7.061626       7.075404
+  101   B3u        7.073176       7.084327
+  102   Au         7.073176       7.084327
+  103   B1u        7.080125       7.089692
+  104   B2u        7.080125       7.089692
+  105   B3u        7.082445       7.091482
+  106   B3g        7.301933       7.349897
+  107   Ag         7.301933       7.349897
+  108   B2g        7.332641       7.369033
+  109   B1g        7.332641       7.369033
+  110   B1u        7.350532       7.444929
+  111   B2u        7.350532       7.444929
+  112   B3g        7.354825       7.382700
+  113   Ag         7.354825       7.382700
+  114   B1g        7.368246       7.390895
+  115   B2g        7.368246       7.390895
+  116   Ag         7.372739       7.393625
+  117   Au         7.395647       7.462444
+  118   B3u        7.395647       7.462444
+  119   B2u        7.423099       7.472937
+  120   B1u        7.423099       7.472937
+  121   B3u        7.432323       7.476432
+  122   Ag         8.149041       8.292006
+  123   B3g        8.149041       8.292006
+  124   B1g        8.210959       8.297426
+  125   B2g        8.210959       8.297426
+  126   Ag         8.232125       8.299335
+  127   Ag         9.000345       9.073937
+  128   B1u       12.859150      12.947796
+  129   B2u       12.859150      12.947796
+  130   B3u       12.936224      12.966306
+  131   B1u       16.661133      16.705033
+  132   B2u       16.661133      16.705033
+  133   B3u       16.693541      16.729200
+  134   Au        16.693541      16.729200
+  135   B1u       16.718898      16.748077
+  136   B2u       16.718898      16.748077
+  137   B3u       16.737091      16.761604
+  138   Au        16.737091      16.761604
+  139   B2u       16.748041      16.769737
+  140   B1u       16.748041      16.769737
+  141   B3u       16.751696      16.772451
+  142   B1u       18.829318      18.918205
+  143   B2u       18.829318      18.918205
+  144   Au        18.880459      18.944992
+  145   B3u       18.880459      18.944992
+  146   B1u       18.911370      18.961124
+  147   B2u       18.911370      18.961124
+  148   B3u       18.921713      18.966512
+  149   Ag        19.069152      19.139379
+  150   B3g       19.069152      19.139379
+  151   B1g       19.111420      19.166298
+  152   B2g       19.111420      19.166298
+  153   Ag        19.141806      19.185574
+  154   B3g       19.141806      19.185574
+  155   B2g       19.160119      19.197159
+  156   B1g       19.160119      19.197159
+  157   Ag        19.166237      19.201023
+  158   B3g       21.146794      21.237225
+  159   Ag        21.146794      21.237225
+  160   B2g       21.206516      21.262021
+  161   B1g       21.206516      21.262021
+  162   Ag        21.226613      21.270354
+  163   Ag        25.908868      25.952625
+  164   B1u       34.057677      34.110537
+  165   B2u       34.057677      34.110537
+  166   B3u       34.125136      34.146289
+  167   Ag        55.008047      55.040223
+  168   B3g       55.008047      55.040223
+  169   B2g       55.054610      55.072142
+  170   B1g       55.054610      55.072142
+  171   Ag        55.070174      55.082809
+  172   B2u       56.017881      56.048431
+  173   B1u       56.017881      56.048431
+  174   Au        56.058042      56.079225
+  175   B3u       56.058042      56.079225
+  176   B1u       56.082203      56.097741
+  177   B2u       56.082203      56.097741
+  178   B3u       56.090267      56.103919
+  179   Ag        68.382345      68.399212
+  180   B3g       76.468023      76.486499
+  181   Ag        76.468023      76.486499
+  182   B2g       76.500945      76.515157
+  183   B1g       76.500945      76.515157
+  184   B3g       76.524508      76.535663
+  185   Ag        76.524508      76.535663
+  186   B2g       76.538664      76.547980
+  187   B1g       76.538664      76.547980
+  188   Ag        76.543386      76.552088
+  189   B1u       89.183364      89.198974
+  190   B2u       89.183364      89.198974
+  191   B3u       89.230905      89.233808
+  192   Ag       148.840624     148.852314
+  193   B3g      148.840624     148.852314
+  194   B2g      148.869413     148.875807
+  195   B1g      148.869413     148.875807
+  196   Ag       148.879017     148.883646
+  197   Ag       172.619622     172.627365
+  198   B1u      181.225989     181.232165
+  199   B2u      181.225989     181.232165
+  200   Au       181.247947     181.252242
+  201   B3u      181.247947     181.252242
+  202   B2u      181.261135     181.264301
+  203   B1u      181.261135     181.264301
+  204   B3u      181.265533     181.268322
+  205   B1u      236.489208     236.494575
+  206   B2u      236.489208     236.494575
+  207   B3u      236.516812     236.517747
+  208   Ag       424.321164     424.323716
+  209   B3g      424.321164     424.323716
+  210   B1g      424.334821     424.336208
+  211   B2g      424.334821     424.336208
+  212   Ag       424.339366     424.340367
+  213   Ag       433.783699     433.785493
+  214   B1u      640.441384     640.443001
+  215   B2u      640.441384     640.443001
+  216   B3u      640.454234     640.454593
+  217   Ag      1502.192366    1502.192754
+ 
+ RETURNING FROM SCF ALGORITHM
+ ======================================================================
+
+ ************************ 2026-12-01 00:49:22 *************************
+ Executing integ...
+
+ Allocation of 20.0 Gbytes of memory...
+ 
+ Number of atoms:                  1
+ Charge:                           0
+ Number of electrons:              8
+ Number of core electrons:         2
+ Spin multiplicity:                3
+ 
+                 Cartesian coordinates [bohr]      Atomic mass [AMU]  Z
+   1  O     0.00000000    0.00000000    0.00000000    15.994915       8
+ 
+ This molecule is a spherical top.
+ 
+ Rotational constants [cm-1]: 
+
+ 
+ Point group: Oh  
+ Computational point group: D2h 
+ 
+ Cartesian coordinates in standard orientation [bohr]
+   1  O     0.00000000    0.00000000    0.00000000
+ 
+ Nuclear repulsion energy [au]:          0.000000000000
+ 
+ 
+ Basis set information:
+ 
+ Maximum angular momentum: i
+ Maximum number of contracted Gaussians:   23
+ Maximum number of primitive Gaussians:    31
+ Spherical harmonic GTOs are used.
+ 
+ 
+ Conventional basis set:
+ 
+   1  O  d-aug-cc-pwcv5z [ 20s 14p 9d 7f 5g 3h | 12s 11p 9d 7f 5g 3h ]
+ 
+ Basis functions:
+            1             2             3             4             5             6             7             8             9            10
+    0    1O1s          1O2s          1O3s          1O4s          1O5s          1O6s          1O7s          1O8s          1O9s          1O10s     
+    1    1O11s         1O12s         1O1pz         1O1py         1O1px         1O2pz         1O2py         1O2px         1O3pz         1O3py     
+    2    1O3px         1O4pz         1O4py         1O4px         1O5pz         1O5py         1O5px         1O6pz         1O6py         1O6px     
+    3    1O7pz         1O7py         1O7px         1O8pz         1O8py         1O8px         1O9pz         1O9py         1O9px         1O10pz    
+    4    1O10py        1O10px        1O11pz        1O11py        1O11px        1O1d-2        1O1d-1        1O1d0         1O1d+1        1O1d+2    
+    5    1O2d-2        1O2d-1        1O2d0         1O2d+1        1O2d+2        1O3d-2        1O3d-1        1O3d0         1O3d+1        1O3d+2    
+    6    1O4d-2        1O4d-1        1O4d0         1O4d+1        1O4d+2        1O5d-2        1O5d-1        1O5d0         1O5d+1        1O5d+2    
+    7    1O6d-2        1O6d-1        1O6d0         1O6d+1        1O6d+2        1O7d-2        1O7d-1        1O7d0         1O7d+1        1O7d+2    
+    8    1O8d-2        1O8d-1        1O8d0         1O8d+1        1O8d+2        1O9d-2        1O9d-1        1O9d0         1O9d+1        1O9d+2    
+    9    1O1f-3        1O1f-2        1O1f-1        1O1f0         1O1f+1        1O1f+2        1O1f+3        1O2f-3        1O2f-2        1O2f-1    
+   10    1O2f0         1O2f+1        1O2f+2        1O2f+3        1O3f-3        1O3f-2        1O3f-1        1O3f0         1O3f+1        1O3f+2    
+   11    1O3f+3        1O4f-3        1O4f-2        1O4f-1        1O4f0         1O4f+1        1O4f+2        1O4f+3        1O5f-3        1O5f-2    
+   12    1O5f-1        1O5f0         1O5f+1        1O5f+2        1O5f+3        1O6f-3        1O6f-2        1O6f-1        1O6f0         1O6f+1    
+   13    1O6f+2        1O6f+3        1O7f-3        1O7f-2        1O7f-1        1O7f0         1O7f+1        1O7f+2        1O7f+3        1O1g-4    
+   14    1O1g-3        1O1g-2        1O1g-1        1O1g0         1O1g+1        1O1g+2        1O1g+3        1O1g+4        1O2g-4        1O2g-3    
+   15    1O2g-2        1O2g-1        1O2g0         1O2g+1        1O2g+2        1O2g+3        1O2g+4        1O3g-4        1O3g-3        1O3g-2    
+   16    1O3g-1        1O3g0         1O3g+1        1O3g+2        1O3g+3        1O3g+4        1O4g-4        1O4g-3        1O4g-2        1O4g-1    
+   17    1O4g0         1O4g+1        1O4g+2        1O4g+3        1O4g+4        1O5g-4        1O5g-3        1O5g-2        1O5g-1        1O5g0     
+   18    1O5g+1        1O5g+2        1O5g+3        1O5g+4        1O1h-5        1O1h-4        1O1h-3        1O1h-2        1O1h-1        1O1h0     
+   19    1O1h+1        1O1h+2        1O1h+3        1O1h+4        1O1h+5        1O2h-5        1O2h-4        1O2h-3        1O2h-2        1O2h-1    
+   20    1O2h0         1O2h+1        1O2h+2        1O2h+3        1O2h+4        1O2h+5        1O3h-5        1O3h-4        1O3h-3        1O3h-2    
+   21    1O3h-1        1O3h0         1O3h+1        1O3h+2        1O3h+3        1O3h+4        1O3h+5    
+ 
+ Maximum number of basis functions per shell:   49
+ Total number of basis functions:    217
+ 
+ 
+ Fitting basis set for the SCF calculation:
+ 
+   1  O  aug-cc-pv5z-ri-jk [ 11s 8p 6d 5f 4g 3h 2i | 11s 8p 6d 5f 4g 3h 2i ]
+ 
+ Basis functions:
+            1             2             3             4             5             6             7             8             9            10
+    0    1O1s          1O2s          1O3s          1O4s          1O5s          1O6s          1O7s          1O8s          1O9s          1O10s     
+    1    1O11s         1O1pz         1O1py         1O1px         1O2pz         1O2py         1O2px         1O3pz         1O3py         1O3px     
+    2    1O4pz         1O4py         1O4px         1O5pz         1O5py         1O5px         1O6pz         1O6py         1O6px         1O7pz     
+    3    1O7py         1O7px         1O8pz         1O8py         1O8px         1O1d-2        1O1d-1        1O1d0         1O1d+1        1O1d+2    
+    4    1O2d-2        1O2d-1        1O2d0         1O2d+1        1O2d+2        1O3d-2        1O3d-1        1O3d0         1O3d+1        1O3d+2    
+    5    1O4d-2        1O4d-1        1O4d0         1O4d+1        1O4d+2        1O5d-2        1O5d-1        1O5d0         1O5d+1        1O5d+2    
+    6    1O6d-2        1O6d-1        1O6d0         1O6d+1        1O6d+2        1O1f-3        1O1f-2        1O1f-1        1O1f0         1O1f+1    
+    7    1O1f+2        1O1f+3        1O2f-3        1O2f-2        1O2f-1        1O2f0         1O2f+1        1O2f+2        1O2f+3        1O3f-3    
+    8    1O3f-2        1O3f-1        1O3f0         1O3f+1        1O3f+2        1O3f+3        1O4f-3        1O4f-2        1O4f-1        1O4f0     
+    9    1O4f+1        1O4f+2        1O4f+3        1O5f-3        1O5f-2        1O5f-1        1O5f0         1O5f+1        1O5f+2        1O5f+3    
+   10    1O1g-4        1O1g-3        1O1g-2        1O1g-1        1O1g0         1O1g+1        1O1g+2        1O1g+3        1O1g+4        1O2g-4    
+   11    1O2g-3        1O2g-2        1O2g-1        1O2g0         1O2g+1        1O2g+2        1O2g+3        1O2g+4        1O3g-4        1O3g-3    
+   12    1O3g-2        1O3g-1        1O3g0         1O3g+1        1O3g+2        1O3g+3        1O3g+4        1O4g-4        1O4g-3        1O4g-2    
+   13    1O4g-1        1O4g0         1O4g+1        1O4g+2        1O4g+3        1O4g+4        1O1h-5        1O1h-4        1O1h-3        1O1h-2    
+   14    1O1h-1        1O1h0         1O1h+1        1O1h+2        1O1h+3        1O1h+4        1O1h+5        1O2h-5        1O2h-4        1O2h-3    
+   15    1O2h-2        1O2h-1        1O2h0         1O2h+1        1O2h+2        1O2h+3        1O2h+4        1O2h+5        1O3h-5        1O3h-4    
+   16    1O3h-3        1O3h-2        1O3h-1        1O3h0         1O3h+1        1O3h+2        1O3h+3        1O3h+4        1O3h+5        1O1i-6    
+   17    1O1i-5        1O1i-4        1O1i-3        1O1i-2        1O1i-1        1O1i0         1O1i+1        1O1i+2        1O1i+3        1O1i+4    
+   18    1O1i+5        1O1i+6        1O2i-6        1O2i-5        1O2i-4        1O2i-3        1O2i-2        1O2i-1        1O2i0         1O2i+1    
+   19    1O2i+2        1O2i+3        1O2i+4        1O2i+5        1O2i+6    
+ 
+ Maximum number of basis functions per shell:   49
+ Total number of basis functions:    195
+ 
+ 
+ The AO basis set is larger than the fitting basis!
+ 
+ Fitting basis set for the correlation calculation:
+ 
+   1  O  d-aug-cc-pwcv5z-ri [ 16s 14p 13d 11f 8g 6h 3i | 16s 14p 13d 11f 8g 6h 3i ]
+ 
+ Basis functions:
+            1             2             3             4             5             6             7             8             9            10
+    0    1O1s          1O2s          1O3s          1O4s          1O5s          1O6s          1O7s          1O8s          1O9s          1O10s     
+    1    1O11s         1O12s         1O13s         1O14s         1O15s         1O16s         1O1pz         1O1py         1O1px         1O2pz     
+    2    1O2py         1O2px         1O3pz         1O3py         1O3px         1O4pz         1O4py         1O4px         1O5pz         1O5py     
+    3    1O5px         1O6pz         1O6py         1O6px         1O7pz         1O7py         1O7px         1O8pz         1O8py         1O8px     
+    4    1O9pz         1O9py         1O9px         1O10pz        1O10py        1O10px        1O11pz        1O11py        1O11px        1O12pz    
+    5    1O12py        1O12px        1O13pz        1O13py        1O13px        1O14pz        1O14py        1O14px        1O1d-2        1O1d-1    
+    6    1O1d0         1O1d+1        1O1d+2        1O2d-2        1O2d-1        1O2d0         1O2d+1        1O2d+2        1O3d-2        1O3d-1    
+    7    1O3d0         1O3d+1        1O3d+2        1O4d-2        1O4d-1        1O4d0         1O4d+1        1O4d+2        1O5d-2        1O5d-1    
+    8    1O5d0         1O5d+1        1O5d+2        1O6d-2        1O6d-1        1O6d0         1O6d+1        1O6d+2        1O7d-2        1O7d-1    
+    9    1O7d0         1O7d+1        1O7d+2        1O8d-2        1O8d-1        1O8d0         1O8d+1        1O8d+2        1O9d-2        1O9d-1    
+   10    1O9d0         1O9d+1        1O9d+2        1O10d-2       1O10d-1       1O10d0        1O10d+1       1O10d+2       1O11d-2       1O11d-1   
+   11    1O11d0        1O11d+1       1O11d+2       1O12d-2       1O12d-1       1O12d0        1O12d+1       1O12d+2       1O13d-2       1O13d-1   
+   12    1O13d0        1O13d+1       1O13d+2       1O1f-3        1O1f-2        1O1f-1        1O1f0         1O1f+1        1O1f+2        1O1f+3    
+   13    1O2f-3        1O2f-2        1O2f-1        1O2f0         1O2f+1        1O2f+2        1O2f+3        1O3f-3        1O3f-2        1O3f-1    
+   14    1O3f0         1O3f+1        1O3f+2        1O3f+3        1O4f-3        1O4f-2        1O4f-1        1O4f0         1O4f+1        1O4f+2    
+   15    1O4f+3        1O5f-3        1O5f-2        1O5f-1        1O5f0         1O5f+1        1O5f+2        1O5f+3        1O6f-3        1O6f-2    
+   16    1O6f-1        1O6f0         1O6f+1        1O6f+2        1O6f+3        1O7f-3        1O7f-2        1O7f-1        1O7f0         1O7f+1    
+   17    1O7f+2        1O7f+3        1O8f-3        1O8f-2        1O8f-1        1O8f0         1O8f+1        1O8f+2        1O8f+3        1O9f-3    
+   18    1O9f-2        1O9f-1        1O9f0         1O9f+1        1O9f+2        1O9f+3        1O10f-3       1O10f-2       1O10f-1       1O10f0    
+   19    1O10f+1       1O10f+2       1O10f+3       1O11f-3       1O11f-2       1O11f-1       1O11f0        1O11f+1       1O11f+2       1O11f+3   
+   20    1O1g-4        1O1g-3        1O1g-2        1O1g-1        1O1g0         1O1g+1        1O1g+2        1O1g+3        1O1g+4        1O2g-4    
+   21    1O2g-3        1O2g-2        1O2g-1        1O2g0         1O2g+1        1O2g+2        1O2g+3        1O2g+4        1O3g-4        1O3g-3    
+   22    1O3g-2        1O3g-1        1O3g0         1O3g+1        1O3g+2        1O3g+3        1O3g+4        1O4g-4        1O4g-3        1O4g-2    
+   23    1O4g-1        1O4g0         1O4g+1        1O4g+2        1O4g+3        1O4g+4        1O5g-4        1O5g-3        1O5g-2        1O5g-1    
+   24    1O5g0         1O5g+1        1O5g+2        1O5g+3        1O5g+4        1O6g-4        1O6g-3        1O6g-2        1O6g-1        1O6g0     
+   25    1O6g+1        1O6g+2        1O6g+3        1O6g+4        1O7g-4        1O7g-3        1O7g-2        1O7g-1        1O7g0         1O7g+1    
+   26    1O7g+2        1O7g+3        1O7g+4        1O8g-4        1O8g-3        1O8g-2        1O8g-1        1O8g0         1O8g+1        1O8g+2    
+   27    1O8g+3        1O8g+4        1O1h-5        1O1h-4        1O1h-3        1O1h-2        1O1h-1        1O1h0         1O1h+1        1O1h+2    
+   28    1O1h+3        1O1h+4        1O1h+5        1O2h-5        1O2h-4        1O2h-3        1O2h-2        1O2h-1        1O2h0         1O2h+1    
+   29    1O2h+2        1O2h+3        1O2h+4        1O2h+5        1O3h-5        1O3h-4        1O3h-3        1O3h-2        1O3h-1        1O3h0     
+   30    1O3h+1        1O3h+2        1O3h+3        1O3h+4        1O3h+5        1O4h-5        1O4h-4        1O4h-3        1O4h-2        1O4h-1    
+   31    1O4h0         1O4h+1        1O4h+2        1O4h+3        1O4h+4        1O4h+5        1O5h-5        1O5h-4        1O5h-3        1O5h-2    
+   32    1O5h-1        1O5h0         1O5h+1        1O5h+2        1O5h+3        1O5h+4        1O5h+5        1O6h-5        1O6h-4        1O6h-3    
+   33    1O6h-2        1O6h-1        1O6h0         1O6h+1        1O6h+2        1O6h+3        1O6h+4        1O6h+5        1O1i-6        1O1i-5    
+   34    1O1i-4        1O1i-3        1O1i-2        1O1i-1        1O1i0         1O1i+1        1O1i+2        1O1i+3        1O1i+4        1O1i+5    
+   35    1O1i+6        1O2i-6        1O2i-5        1O2i-4        1O2i-3        1O2i-2        1O2i-1        1O2i0         1O2i+1        1O2i+2    
+   36    1O2i+3        1O2i+4        1O2i+5        1O2i+6        1O3i-6        1O3i-5        1O3i-4        1O3i-3        1O3i-2        1O3i-1    
+   37    1O3i0         1O3i+1        1O3i+2        1O3i+3        1O3i+4        1O3i+5        1O3i+6    
+ 
+ Maximum number of basis functions per shell:   77
+ Total number of basis functions:    377
+ 
+ 
+ Old basis set for SCF restart
+ 
+   1  O  d-aug-cc-pwcv5z [ 20s 14p 9d 7f 5g 3h | 12s 11p 9d 7f 5g 3h ]
+ 
+ Basis functions:
+            1             2             3             4             5             6             7             8             9            10
+    0    1O1s          1O2s          1O3s          1O4s          1O5s          1O6s          1O7s          1O8s          1O9s          1O10s     
+    1    1O11s         1O12s         1O1pz         1O1py         1O1px         1O2pz         1O2py         1O2px         1O3pz         1O3py     
+    2    1O3px         1O4pz         1O4py         1O4px         1O5pz         1O5py         1O5px         1O6pz         1O6py         1O6px     
+    3    1O7pz         1O7py         1O7px         1O8pz         1O8py         1O8px         1O9pz         1O9py         1O9px         1O10pz    
+    4    1O10py        1O10px        1O11pz        1O11py        1O11px        1O1d-2        1O1d-1        1O1d0         1O1d+1        1O1d+2    
+    5    1O2d-2        1O2d-1        1O2d0         1O2d+1        1O2d+2        1O3d-2        1O3d-1        1O3d0         1O3d+1        1O3d+2    
+    6    1O4d-2        1O4d-1        1O4d0         1O4d+1        1O4d+2        1O5d-2        1O5d-1        1O5d0         1O5d+1        1O5d+2    
+    7    1O6d-2        1O6d-1        1O6d0         1O6d+1        1O6d+2        1O7d-2        1O7d-1        1O7d0         1O7d+1        1O7d+2    
+    8    1O8d-2        1O8d-1        1O8d0         1O8d+1        1O8d+2        1O9d-2        1O9d-1        1O9d0         1O9d+1        1O9d+2    
+    9    1O1f-3        1O1f-2        1O1f-1        1O1f0         1O1f+1        1O1f+2        1O1f+3        1O2f-3        1O2f-2        1O2f-1    
+   10    1O2f0         1O2f+1        1O2f+2        1O2f+3        1O3f-3        1O3f-2        1O3f-1        1O3f0         1O3f+1        1O3f+2    
+   11    1O3f+3        1O4f-3        1O4f-2        1O4f-1        1O4f0         1O4f+1        1O4f+2        1O4f+3        1O5f-3        1O5f-2    
+   12    1O5f-1        1O5f0         1O5f+1        1O5f+2        1O5f+3        1O6f-3        1O6f-2        1O6f-1        1O6f0         1O6f+1    
+   13    1O6f+2        1O6f+3        1O7f-3        1O7f-2        1O7f-1        1O7f0         1O7f+1        1O7f+2        1O7f+3        1O1g-4    
+   14    1O1g-3        1O1g-2        1O1g-1        1O1g0         1O1g+1        1O1g+2        1O1g+3        1O1g+4        1O2g-4        1O2g-3    
+   15    1O2g-2        1O2g-1        1O2g0         1O2g+1        1O2g+2        1O2g+3        1O2g+4        1O3g-4        1O3g-3        1O3g-2    
+   16    1O3g-1        1O3g0         1O3g+1        1O3g+2        1O3g+3        1O3g+4        1O4g-4        1O4g-3        1O4g-2        1O4g-1    
+   17    1O4g0         1O4g+1        1O4g+2        1O4g+3        1O4g+4        1O5g-4        1O5g-3        1O5g-2        1O5g-1        1O5g0     
+   18    1O5g+1        1O5g+2        1O5g+3        1O5g+4        1O1h-5        1O1h-4        1O1h-3        1O1h-2        1O1h-1        1O1h0     
+   19    1O1h+1        1O1h+2        1O1h+3        1O1h+4        1O1h+5        1O2h-5        1O2h-4        1O2h-3        1O2h-2        1O2h-1    
+   20    1O2h0         1O2h+1        1O2h+2        1O2h+3        1O2h+4        1O2h+5        1O3h-5        1O3h-4        1O3h-3        1O3h-2    
+   21    1O3h-1        1O3h0         1O3h+1        1O3h+2        1O3h+3        1O3h+4        1O3h+5    
+ 
+ Maximum number of basis functions per shell:   77
+ Total number of basis functions:    217
+ 
+ 
+ Complimentary auxiliary basis set (CABS):
+ 
+   1  O  aug-cc-pv5z-ri-jk [ 11s 8p 6d 5f 4g 3h 2i | 11s 8p 6d 5f 4g 3h 2i ]
+ 
+ Basis functions:
+            1             2             3             4             5             6             7             8             9            10
+    0    1O1s          1O2s          1O3s          1O4s          1O5s          1O6s          1O7s          1O8s          1O9s          1O10s     
+    1    1O11s         1O1pz         1O1py         1O1px         1O2pz         1O2py         1O2px         1O3pz         1O3py         1O3px     
+    2    1O4pz         1O4py         1O4px         1O5pz         1O5py         1O5px         1O6pz         1O6py         1O6px         1O7pz     
+    3    1O7py         1O7px         1O8pz         1O8py         1O8px         1O1d-2        1O1d-1        1O1d0         1O1d+1        1O1d+2    
+    4    1O2d-2        1O2d-1        1O2d0         1O2d+1        1O2d+2        1O3d-2        1O3d-1        1O3d0         1O3d+1        1O3d+2    
+    5    1O4d-2        1O4d-1        1O4d0         1O4d+1        1O4d+2        1O5d-2        1O5d-1        1O5d0         1O5d+1        1O5d+2    
+    6    1O6d-2        1O6d-1        1O6d0         1O6d+1        1O6d+2        1O1f-3        1O1f-2        1O1f-1        1O1f0         1O1f+1    
+    7    1O1f+2        1O1f+3        1O2f-3        1O2f-2        1O2f-1        1O2f0         1O2f+1        1O2f+2        1O2f+3        1O3f-3    
+    8    1O3f-2        1O3f-1        1O3f0         1O3f+1        1O3f+2        1O3f+3        1O4f-3        1O4f-2        1O4f-1        1O4f0     
+    9    1O4f+1        1O4f+2        1O4f+3        1O5f-3        1O5f-2        1O5f-1        1O5f0         1O5f+1        1O5f+2        1O5f+3    
+   10    1O1g-4        1O1g-3        1O1g-2        1O1g-1        1O1g0         1O1g+1        1O1g+2        1O1g+3        1O1g+4        1O2g-4    
+   11    1O2g-3        1O2g-2        1O2g-1        1O2g0         1O2g+1        1O2g+2        1O2g+3        1O2g+4        1O3g-4        1O3g-3    
+   12    1O3g-2        1O3g-1        1O3g0         1O3g+1        1O3g+2        1O3g+3        1O3g+4        1O4g-4        1O4g-3        1O4g-2    
+   13    1O4g-1        1O4g0         1O4g+1        1O4g+2        1O4g+3        1O4g+4        1O1h-5        1O1h-4        1O1h-3        1O1h-2    
+   14    1O1h-1        1O1h0         1O1h+1        1O1h+2        1O1h+3        1O1h+4        1O1h+5        1O2h-5        1O2h-4        1O2h-3    
+   15    1O2h-2        1O2h-1        1O2h0         1O2h+1        1O2h+2        1O2h+3        1O2h+4        1O2h+5        1O3h-5        1O3h-4    
+   16    1O3h-3        1O3h-2        1O3h-1        1O3h0         1O3h+1        1O3h+2        1O3h+3        1O3h+4        1O3h+5        1O1i-6    
+   17    1O1i-5        1O1i-4        1O1i-3        1O1i-2        1O1i-1        1O1i0         1O1i+1        1O1i+2        1O1i+3        1O1i+4    
+   18    1O1i+5        1O1i+6        1O2i-6        1O2i-5        1O2i-4        1O2i-3        1O2i-2        1O2i-1        1O2i0         1O2i+1    
+   19    1O2i+2        1O2i+3        1O2i+4        1O2i+5        1O2i+6    
+ 
+ Maximum number of basis functions per shell:   77
+ Total number of basis functions:    195
+ 
+ 
+ Character table for point group D2h:
+ 
+          E  C2z C2y C2x  i  Qxy Qxz Qyz 
+    Ag    1   1   1   1   1   1   1   1
+    B1g   1   1  -1  -1   1   1  -1  -1
+    B2g   1  -1   1  -1   1  -1   1  -1
+    B3g   1  -1  -1   1   1  -1  -1   1
+    Au    1   1   1   1  -1  -1  -1  -1
+    B1u   1   1  -1  -1  -1  -1   1   1
+    B2u   1  -1   1  -1  -1   1  -1   1
+    B3u   1  -1  -1   1  -1   1   1  -1
+ 
+ Number of basis functions per irrep:
+    Ag     88
+    B1g    39
+    B2g    39
+    B3g    39
+    Au     24
+    B1u    61
+    B2u    61
+    B3u    61
+ 
+ 
+ Calculation of overlap integrals...
+ CPU time [min]:     0.011                   Wall time [min]:     0.008
+ 
+ Calculation of the square root of the overlap matrix...
+ Minimum eigenvalue of the overlap matrix: 0.869720E-09
+ Warning! Near linear dependence in the AO basis set.
+ This may result in convergence problems.
+ CPU time [min]:     0.012                   Wall time [min]:     0.008
+ 
+ Calculation of kinetic energy integrals...
+ CPU time [min]:     0.012                   Wall time [min]:     0.008
+ Calculation of nuclear attraction integrals...
+ CPU time [min]:     0.013                   Wall time [min]:     0.008
+ Calculation of overlap integrals...
+ CPU time [min]:     0.013                   Wall time [min]:     0.009
+ 
+ Calculation of prescreening integrals...
+ Memory requirement   0.933 GB/thread, 955.011 MB/thread,   3.731 GB total
+ CPU time [min]:     0.285                   Wall time [min]:     0.273
+ 
+ Calculation of two-center Coulomb integrals...
+   3% done.
+  26% done.
+  49% done.
+  75% done.
+ 100% done.
+ CPU time [min]:     0.286                   Wall time [min]:     0.273
+ 
+ Cholesky decomposition of the two-center matrix...
+ Reciprocal of the condition number:  0.537909E-03
+ CPU time [min]:     0.286                   Wall time [min]:     0.274
+ 
+
+ ************************ 2026-12-01 00:49:39 *************************
+ Executing scf...
+
+ @scfsetup: integrals calculated directly
+            mrcc/integ direct run
+ @scfsetup: calc on blockdiagonal matrices
+            using symmetry adapted basis
+ @scfsetup: diis switched on
+ @scfsetup: number of steps to extrapolate from  10
+ @scfsetup: tolerance in energy deviation    0.100000E-11
+            tolerance in density deviation    0.100000E-12
+ @scfsetup: maximum number of iterations:9999
+ @scfsetup: unrestricted hf calc
+ @scfsetup: restarting scf from SCFDENSITIES file
+ @scfsetup: occupation set:
+            by user in MINP
+ @scfsetup: the forced occupation is
+ ALPHA OCC:   2   0   0   0   0   1   1   1
+ BETA  OCC:   2   0   0   0   0   0   0   1
+ @scfsetup: Parameter-set for SCF acceleration: normal
+ @scfsetup: diis runs from iteration:   2
+ @scfsetup: diis runs to iteration:9999
+ @scfsetup: diis runs in every iteration
+ @scfsetup: diiswatch is disabled                   
+ @scfsetup: diis dtol criteria to switch on:      0.0000E+00
+           (or the iteration number below is reached)
+ @scfsetup: static damping scheme
+            iteration step criteria to turn damping off: 3
+ @scfsetup: dynamic level shifting
+            tolarance in HOMO-LUMO gap:  0.200
+            tolarance in density deviation:     0.0000E+00
+            iteration step criteria to turn level shifting off: 8
+ Allocation of 20.0 Gbytes of memory...
+ Constructing alpha Fock-matrix...
+ 
+ First step of Coulomb...
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.010                   Wall time [min]:     0.020
+ 
+ Second step of Coulomb...
+   1% done.
+  14% done.
+  51% done.
+ CPU time [min]:     0.019                   Wall time [min]:     0.022
+ 
+ 
+ First step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 5.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.034                   Wall time [min]:     0.026
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.034                   Wall time [min]:     0.026
+ 
+ Constructing beta Fock-matrix...
+ 
+ First step of exchange...
+ Exchange contribution is evaluated for MOs 1 to 3.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.048                   Wall time [min]:     0.030
+ 
+ Fitting and assembly step of exchange...
+ CPU time [min]:     0.048                   Wall time [min]:     0.030
+ 
+
+ ************************ 2026-12-01 00:49:40 *************************
+ Executing mp2f12...
+
+ MP2-F12 calculation
+ 
+ Allocation of 20.0 Gbytes of memory...
+ 
+ Number of alpha electrons:                       5
+ Number of beta  electrons:                       3
+ Number of core orbitals:                         0
+ Number of AOs:                                 217
+ Number of auxiliary functions:                 195
+ Number of non-redundant auxiliary functions:   186
+ Number of non-redundant CABS functions:        403
+ 
+ Calculating CABS singles correction...
+ Iter.  Convergence
+   1     0.00013920
+   2     0.00004859
+   3     0.00001624
+   4     0.00000358
+   5     0.00000082
+   6     0.00000041
+   7     0.00000004
+   8     0.00000002
+   9     0.00000000
+  10     0.00000000
+  11     0.00000000
+  12     0.00000000
+ Iter.  Convergence
+   1     0.00015887
+   2     0.00007197
+   3     0.00002675
+   4     0.00000404
+   5     0.00000171
+   6     0.00000020
+   7     0.00000004
+   8     0.00000001
+   9     0.00000000
+  10     0.00000000
+  11     0.00000000
+ CPU time [min]:     0.011                   Wall time [min]:     0.006
+ 
+ Open-shell CC memory requirements
+ In-memory:
+  Coulomb integrals      :    1006.13 MB
+  f12 integrals          :      23.18 MB
+  f12/r12 integrals      :      12.48 MB
+  f12^2 integrals        :      23.18 MB
+  Working space 1        :       5.93 MB
+  Working space 2        :     514.30 MB
+  Working space 3        :       5.93 MB
+  Integral calculation   :      33.55 MB
+ ----------------------------------------------------------
+  Total                  :       1.59 GB
+ Block version:
+  Coulomb integrals      :      23.18 MB
+  f12 integrals          :      23.18 MB
+  f12/r12 integrals      :      12.48 MB
+  f12^2 integrals        :      23.18 MB
+  Working space 1        :       5.93 MB
+  Working space 2        :      11.85 MB
+  Working space 3        :       5.93 MB
+  Integral calculation   :      33.55 MB
+ ----------------------------------------------------------
+  Total                  :     139.28 MB
+ 
+ Calculating Coulomb integrals in memory...
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.346                   Wall time [min]:     0.108
+ 
+ Calculating (DelF12)^2 integrals...
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.383                   Wall time [min]:     0.119
+ 
+ Calculating F12/r12 integrals...
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ Calc. int. B1 + int. V, F12/r12 cont. in memory
+ CPU time [min]:     0.404                   Wall time [min]:     0.125
+ 
+ Calculating F12^2 integrals...
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.472                   Wall time [min]:     0.145
+ 
+ Calculating F12 integrals...
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+   4% done.
+  17% done.
+  41% done.
+  72% done.
+ 100% done.
+ CPU time [min]:     0.524                   Wall time [min]:     0.163
+ 
+ Calculating pair energies...
+ MP2 pair energies calculated in memory...
+     MOs     MP2 pair energy [au]  F12 pair energy [au]
+   1a   2a     -0.000507450804       -0.000006252127
+   1a   3a     -0.001426717248       -0.000008643553
+   2a   3a     -0.002703549744       -0.000018893498
+   1a   4a     -0.001471891785       -0.000009027093
+   2a   4a     -0.002560364269       -0.000017281995
+   3a   4a     -0.008789579009       -0.000033792883
+   1a   5a     -0.001471891785       -0.000009027093
+   2a   5a     -0.002560364269       -0.000017281995
+   3a   5a     -0.008789579009       -0.000033792883
+   4a   5a     -0.008704627534       -0.000034537027
+ 1. F12 contribution [au]:          -0.000188530148
+   1b   2b     -0.000820062954       -0.000005554747
+   1b   3b     -0.001362364944       -0.000007836562
+   2b   3b     -0.004681532874       -0.000015078139
+ 2. F12 contribution [au]:          -0.000216999596
+   1a   1b     -0.039386289852       -0.001192250304
+   1a   2b     -0.002302933172       -0.000053209888
+   1a   3b     -0.001764818339       -0.000064612796
+   2a   1b     -0.002222943737       -0.000059181910
+   2a   2b     -0.012457871503       -0.000542320631
+   2a   3b     -0.011039266746       -0.000563638392
+   3a   1b     -0.002032885010       -0.000070340881
+   3a   2b     -0.017687030009       -0.000630555381
+   3a   3b     -0.024745610886       -0.000901526505
+   4a   1b     -0.002149913029       -0.000073235990
+   4a   2b     -0.018069556569       -0.000597191153
+   4a   3b     -0.012404288304       -0.000371192518
+   5a   1b     -0.002149913029       -0.000073235990
+   5a   2b     -0.018069556569       -0.000597191153
+   5a   3b     -0.012404288304       -0.000371192518
+ 2. F12 contribution [au]:          -0.006377875606
+ CPU time [min]:     0.546                   Wall time [min]:     0.170
+ 
+ Contribution of orbitals to correlation energy:
+  MO          MP2 [au]              F12 [au]           (MP2+F12)/MP2
+   1a     -0.024165996493       -0.000671511427        1.027787450323
+   2a     -0.017025905536       -0.000612425274        1.035970202765
+   3a     -0.033087475457       -0.000848772793        1.025652389032
+   4a     -0.027075110250       -0.000568129329        1.020983453963
+   5a     -0.027075110250       -0.000568129329        1.020983453963
+   1b     -0.025062186278       -0.000740818192        1.029559200607
+   2b     -0.037044271825       -0.001220550546        1.032948428633
+   3b     -0.034201085198       -0.001147538714        1.033552698918
+ 
+ Reference energy [au]:                   -74.818844718929
+ CABS singles correction [au]:             -0.000046459040
+ Corrected reference energy [au]:         -74.818891177969
+ MP2 correlation energy [au]:              -0.224737141286
+ MP2 energy [au]:                         -75.043581860216
+ F12 contribution [au]:                    -0.005757481990
+ Coupling term [au]:                       -0.000620393616
+ MP2-F12 correlation energy [au]:          -0.231115016892
+ MP2-F12 energy [au]:                     -75.050006194861
+ 
+ CPU time [min]:     0.546                   Wall time [min]:     0.170
+ 
+ Calculating CCSD-F12 intermediates...
+ Intermediate V, F12/r12 contribution...
+ CPU time [min]:     0.561                   Wall time [min]:     0.175
+ Intermediate V, F12 contribution, alpha-alpha block...
+ CPU time [min]:     1.416                   Wall time [min]:     0.453
+ Intermediate V, F12 contribution, beta-beta block...
+ CPU time [min]:     1.980                   Wall time [min]:     0.720
+ Intermediate V, F12 contribution, alpha-beta block...
+ CPU time [min]:     3.146                   Wall time [min]:     1.308
+ Intermediate U...
+ CPU time [min]:     3.149                   Wall time [min]:     1.310
+ Intermediate C, alpha...
+ CPU time [min]:     3.165                   Wall time [min]:     1.317
+ Intermediate C, beta...
+ CPU time [min]:     3.175                   Wall time [min]:     1.322
+ Saving intermediates...
+ CPU time [min]:     3.177                   Wall time [min]:     1.323
+ Returning from ccimed...
+
+ ************************ 2026-12-01 01:04:45 *************************
+ Executing goldstone...
+
+ Generation of CC equations in terms of H and T...
+ Generation of antisymmetrized Goldstone diagrams...
+ Number of diagrams in T^1 equations:    14
+ Number of diagrams in T^2 equations:    31
+ Translation of diagrams to factorized equations...
+ Optimizing intermediate calculation...
+ Number of floating-point operations per iteration step:   3.5913E+09
+ Probable CPU time per iteration step (hours):      0.04
+ Required memory (Mbytes):  268181.9
+ Number of intermediates:                                  43
+ Number of intermediates to be stored:                     20
+ Length of intermediate file (Mbytes):    4214.4
+
+ ************************ 2026-12-01 01:04:45 *************************
+ Executing xmrcc...
+
+ **********************************************************************
+ CC(                     2 ) calculation 
+ 
+ 
+ Allocation of****** Mbytes of memory...
+ Number of spinorbitals:                   434
+ Number of alpha electrons:                        5
+ Number of beta electrons:                         3
+ Spin multiplicity:                     2
+ z-component of spin:  1.0
+ Spatial symmetry:                      4
+ Convergence criterion:  1.0E-10
+ Construction of occupation graphs...
+ Number of                     0 -fold excitations:                      1
+ Number of                     1 -fold excitations:                    304
+ Number of                     2 -fold excitations:                 127912
+ Total number of configurations:                 128217
+ Calculation of coupling coefficients...
+ Length of intermediate file (Mbytes):    3185.9
+ 
+ ======================================================================
+ 
+ Memory requirements /Mbyte/: 
+               Minimal        Optimal
+ Real*8:       2162.1957     17059.8158
+ Integer:        12.4373
+ Total:        2174.6330     17072.2531
+ 
+
+ ************************ 2026-12-01 01:05:00 *************************
+ Executing goldstone...
+
+ Generation of CC equations in terms of H and T...
+ Generation of antisymmetrized Goldstone diagrams...
+ Number of diagrams in T^1 equations:    14
+ Number of diagrams in T^2 equations:    31
+ Translation of diagrams to factorized equations...
+ Optimizing intermediate calculation...
+ Number of floating-point operations per iteration step:   3.5913E+09
+ Probable CPU time per iteration step (hours):      0.04
+ Required memory (Mbytes):  268181.9
+ Number of intermediates:                                  43
+ Number of intermediates to be stored:                     20
+ Length of intermediate file (Mbytes):    4214.4
+
+ ************************ 2026-12-01 01:05:01 *************************
+ Executing xmrcc...
+
+ **********************************************************************
+ CC(                     2 ) calculation 
+ 
+ 
+ Allocation of****** Mbytes of memory...
+ Number of spinorbitals:                   434
+ Number of alpha electrons:                        5
+ Number of beta electrons:                         3
+ Spin multiplicity:                     2
+ z-component of spin:  1.0
+ Spatial symmetry:                      4
+ Convergence criterion:  1.0E-10
+ Construction of occupation graphs...
+ Number of                     0 -fold excitations:                      1
+ Number of                     1 -fold excitations:                    304
+ Number of                     2 -fold excitations:                 127912
+ Total number of configurations:                 128217
+ Calculation of coupling coefficients...
+ Length of intermediate file (Mbytes):    3185.9
+ 
+ ======================================================================
+ 
+ Memory requirements /Mbyte/: 
+               Minimal        Optimal
+ Real*8:       2162.1957     17059.8158
+ Integer:        12.4373
+ Total:        2174.6330     17072.2531
+ 
+
+ ************************ 2026-12-01 01:05:01 *************************
+ Executing mrcc...
+
+ **********************************************************************
+ CCSD calculation                                                       
+ 
+ 
+ OpenMP parallel version is running.
+ Number of CPU cores:   4
+ Allocation of17059.8 Mbytes of memory...
+ Number of spinorbitals: 434
+ Number of alpha electrons:  5
+ Number of beta  electrons:  3
+ Spin multiplicity: 3
+ z-component of spin:  1.0
+ Spatial symmetry: 4
+ Convergence criterion:  1.0E-10
+ Construction of occupation graphs...
+ Number of 0-fold excitations: 1
+ Number of 1-fold excitations: 304
+ Number of 2-fold excitations: 127912
+ Total number of determinants: 128217
+ Calculation of coupling coefficients...
+ Initial cluster amplitudes are generated.
+ Length of intermediate file (Mbytes):    3185.9
+ Reading integral list from unit 55...
+ Sorting integrals...
+ Sorting integrals...
+ Sorting integrals...
+ Sorting integrals...
+ Energy of reference determinant [au]:     -17.953467633207
+ Calculation of MP denominators...
+ 
+ Starting CC iteration...
+ ======================================================================
+ Norm of residual vector:     6.52682795
+ CPU time [min]:     6.278                   Wall time [min]:     6.011
+ 
+ Iteration  1  CC energy:   -16.21793593  Energy decrease:   1.73553171
+ ======================================================================
+ Norm of residual vector:    32.09894156
+ CPU time [min]:     8.258                   Wall time [min]:     7.875
+ 
+ Iteration  2  CC energy:   -16.49060741  Energy decrease:   0.27267148
+ ======================================================================
+ Norm of residual vector:    29.20100154
+ CPU time [min]:    10.296                   Wall time [min]:     9.803
+ 
+ Iteration  3  CC energy:   -16.90728338  Energy decrease:   0.41667598
+ ======================================================================
+ Norm of residual vector:    25.56498305
+ CPU time [min]:    12.705                   Wall time [min]:    12.126
+ 
+ Iteration  4  CC energy:   -17.41875216  Energy decrease:   0.51146878
+ ======================================================================
+ Norm of residual vector:    23.03681774
+ CPU time [min]:    14.595                   Wall time [min]:    13.891
+ 
+ Iteration  5  CC energy:   -19.13623659  Energy decrease:   1.71748443
+ ======================================================================
+ Norm of residual vector:    11.59609288
+ CPU time [min]:    16.623                   Wall time [min]:    15.803
+ 
+ Iteration  6  CC energy:   -19.39384508  Energy decrease:   0.25760848
+ ======================================================================
+ Norm of residual vector:    11.50789377
+ CPU time [min]:    18.643                   Wall time [min]:    17.692
+ 
+ Iteration  7  CC energy:   -20.04396726  Energy decrease:   0.65012219
+ ======================================================================
+ Norm of residual vector:     8.70726600
+ CPU time [min]:    20.517                   Wall time [min]:    19.424
+ 
+ Iteration  8  CC energy:   -20.05972304  Energy decrease:   0.01575577
+ ======================================================================
+ Norm of residual vector:     8.71588942
+ CPU time [min]:    22.392                   Wall time [min]:    21.145
+ 
+ Iteration  9  CC energy:   -20.44938230  Energy decrease:   0.38965926
+ ======================================================================
+ Norm of residual vector:     8.16307476
+ CPU time [min]:    24.300                   Wall time [min]:    22.883
+ 
+ Iteration 10  CC energy:   -20.49917538  Energy decrease:   0.04979308
+ ======================================================================
+ Norm of residual vector:     8.10018820
+ CPU time [min]:    26.262                   Wall time [min]:    24.667
+ 
+ Iteration 11  CC energy:   -20.85552738  Energy decrease:   0.35635201
+ ======================================================================
+ Norm of residual vector:     7.85212964
+ CPU time [min]:    28.417                   Wall time [min]:    26.623
+ 
+ Iteration 12  CC energy:   -20.89395156  Energy decrease:   0.03842418
+ ======================================================================
+ Norm of residual vector:     7.85545304
+ CPU time [min]:    30.446                   Wall time [min]:    28.466
+ 
+ Iteration 13  CC energy:   -20.87233461  Energy decrease:   0.02161695
+ ======================================================================
+ Norm of residual vector:     7.56324078
+ CPU time [min]:    32.611                   Wall time [min]:    30.409
+ 
+ Iteration 14  CC energy:   -20.87115330  Energy decrease:   0.00118131
+ ======================================================================
+ Norm of residual vector:     7.54067526
+ CPU time [min]:    34.698                   Wall time [min]:    32.280
+ 
+ Iteration 15  CC energy:   -20.88646302  Energy decrease:   0.01530972
+ ======================================================================
+ Norm of residual vector:     7.31951204
+ CPU time [min]:    36.777                   Wall time [min]:    34.146
+ 
+ Iteration 16  CC energy:   -20.92365789  Energy decrease:   0.03719487
+ ======================================================================
+ Norm of residual vector:     7.07448172
+ CPU time [min]:    38.935                   Wall time [min]:    36.071
+ 
+ Iteration 17  CC energy:   -20.88543676  Energy decrease:   0.03822113
+ ======================================================================
+ Norm of residual vector:     7.10571466
+ CPU time [min]:    41.247                   Wall time [min]:    38.120
+ 
+ Iteration 18  CC energy:   -20.86730326  Energy decrease:   0.01813349
+ ======================================================================
+ Norm of residual vector:     7.03006882
+ CPU time [min]:    43.515                   Wall time [min]:    40.132
+ 
+ Iteration 19  CC energy:   -20.97500875  Energy decrease:   0.10770549
+ ======================================================================
+ Norm of residual vector:     6.55050511
+ CPU time [min]:    45.717                   Wall time [min]:    42.073
+ 
+ Iteration 20  CC energy:   -20.97372655  Energy decrease:   0.00128220
+ ======================================================================
+ Norm of residual vector:     6.56786613
+ CPU time [min]:    47.914                   Wall time [min]:    43.989
+ 
+ Iteration 21  CC energy:   -21.03080945  Energy decrease:   0.05708290
+ ======================================================================
+ Norm of residual vector:     6.02013008
+ CPU time [min]:    50.167                   Wall time [min]:    45.966
+ 
+ Iteration 22  CC energy:   -21.05020774  Energy decrease:   0.01939830
+ ======================================================================
+ Norm of residual vector:     5.77502726
+ CPU time [min]:    52.406                   Wall time [min]:    47.939
+ 
+ Iteration 23  CC energy:   -21.04825096  Energy decrease:   0.00195678
+ ======================================================================
+ Norm of residual vector:     5.77553421
+ CPU time [min]:    55.230                   Wall time [min]:    50.467
+ 
+ Iteration 24  CC energy:   -21.19464049  Energy decrease:   0.14638953
+ ======================================================================
+ Norm of residual vector:     5.43469232
+ CPU time [min]:    57.940                   Wall time [min]:    52.912
+ 
+ Iteration 25  CC energy:   -21.25144409  Energy decrease:   0.05680361
+ ======================================================================
+ Norm of residual vector:     5.16450181
+ CPU time [min]:    60.276                   Wall time [min]:    54.979
+ 
+ Iteration 26  CC energy:   -21.25216152  Energy decrease:   0.00071742
+ ======================================================================
+ Norm of residual vector:     5.16502430
+ CPU time [min]:    63.030                   Wall time [min]:    57.448
+ 
+ Iteration 27  CC energy:   -21.25125020  Energy decrease:   0.00091132
+ ======================================================================
+ Norm of residual vector:     5.15510397
+ CPU time [min]:    65.952                   Wall time [min]:    60.000
+ 
+ Iteration 28  CC energy:   -21.32507353  Energy decrease:   0.07382333
+ ======================================================================
+ Norm of residual vector:     5.02351590
+ CPU time [min]:    68.215                   Wall time [min]:    62.001
+ 
+ Iteration 29  CC energy:   -21.47869032  Energy decrease:   0.15361679
+ ======================================================================
+ Norm of residual vector:     4.69990240
+ CPU time [min]:    70.929                   Wall time [min]:    64.465
+ 
+ Iteration 30  CC energy:   -21.48551333  Energy decrease:   0.00682301
+ ======================================================================
+ Norm of residual vector:     4.70576291
+ CPU time [min]:    73.701                   Wall time [min]:    66.989
+ 
+ Iteration 31  CC energy:   -21.47009444  Energy decrease:   0.01541889
+ ======================================================================
+ Norm of residual vector:     4.66102656
+ CPU time [min]:    76.507                   Wall time [min]:    69.519
+ 
+ Iteration 32  CC energy:   -21.53293679  Energy decrease:   0.06284235
+ ======================================================================
+ Norm of residual vector:     4.54192192
+ CPU time [min]:    79.199                   Wall time [min]:    71.913
+ 
+ Iteration 33  CC energy:   -21.53154659  Energy decrease:   0.00139020
+ ======================================================================
+ Norm of residual vector:     4.54046127
+ CPU time [min]:    81.456                   Wall time [min]:    73.850
+ 
+ Iteration 34  CC energy:   -21.54079239  Energy decrease:   0.00924580
+ ======================================================================
+ Norm of residual vector:     4.41290729
+ CPU time [min]:    84.018                   Wall time [min]:    76.163
+ 
+ Iteration 35  CC energy:   -21.54717066  Energy decrease:   0.00637826
+ ======================================================================
+ Norm of residual vector:     4.38981588
+ CPU time [min]:    86.642                   Wall time [min]:    78.529
+ 
+ Iteration 36  CC energy:   -21.53350877  Energy decrease:   0.01366188
+ ======================================================================
+ Norm of residual vector:     4.34751484
+ CPU time [min]:    88.902                   Wall time [min]:    80.499
+ 
+ Iteration 37  CC energy:   -21.53286172  Energy decrease:   0.00064705
+ ======================================================================
+ Norm of residual vector:     4.26396378
+ CPU time [min]:    91.042                   Wall time [min]:    82.372
+ 
+ Iteration 38  CC energy:   -21.53825643  Energy decrease:   0.00539471
+ ======================================================================
+ Norm of residual vector:     4.24555509
+ CPU time [min]:    93.489                   Wall time [min]:    84.428
+ 
+ Iteration 39  CC energy:   -21.50722508  Energy decrease:   0.03103135
+ ======================================================================
+ Norm of residual vector:     4.16948564
+ CPU time [min]:    95.911                   Wall time [min]:    86.455
+ 
+ Iteration 40  CC energy:   -21.49606217  Energy decrease:   0.01116292
+ ======================================================================
+ Norm of residual vector:     4.04283012
+ CPU time [min]:    98.371                   Wall time [min]:    88.507
+ 
+ Iteration 41  CC energy:   -21.48873492  Energy decrease:   0.00732724
+ ======================================================================
+ Norm of residual vector:     4.04951414
+ CPU time [min]:   100.626                   Wall time [min]:    90.432
+ 
+ Iteration 42  CC energy:   -21.49005085  Energy decrease:   0.00131592
+ ======================================================================
+ Norm of residual vector:     3.96994875
+ CPU time [min]:   102.829                   Wall time [min]:    92.330
+ 
+ Iteration 43  CC energy:   -21.49051633  Energy decrease:   0.00046548
+ ======================================================================
+ Norm of residual vector:     3.96969887
+ CPU time [min]:   105.742                   Wall time [min]:    94.680
+ 
+ Iteration 44  CC energy:   -21.47897529  Energy decrease:   0.01154103
+ ======================================================================
+ Norm of residual vector:     3.92287238
+ CPU time [min]:   108.295                   Wall time [min]:    96.809
+ 
+ Iteration 45  CC energy:   -21.48198786  Energy decrease:   0.00301256
+ ======================================================================
+ Norm of residual vector:     3.89456943
+ CPU time [min]:   111.126                   Wall time [min]:    99.104
+ 
+ Iteration 46  CC energy:   -21.48001034  Energy decrease:   0.00197752
+ ======================================================================
+ Norm of residual vector:     3.89375911
+ CPU time [min]:   113.597                   Wall time [min]:   101.163
+ 
+ Iteration 47  CC energy:   -21.47962159  Energy decrease:   0.00038874
+ ======================================================================
+ Norm of residual vector:     3.88885357
+ CPU time [min]:   116.725                   Wall time [min]:   103.671
+ 
+ Iteration 48  CC energy:   -21.47780372  Energy decrease:   0.00181787
+ ======================================================================
+ Norm of residual vector:     3.89121102
+ CPU time [min]:   119.651                   Wall time [min]:   106.030
+ 
+ Iteration 49  CC energy:   -21.47783509  Energy decrease:   0.00003136
+ ======================================================================
+ Norm of residual vector:     3.89141123
+ CPU time [min]:   122.388                   Wall time [min]:   108.256
+ 
+ Iteration 50  CC energy:   -21.47828917  Energy decrease:   0.00045408
+ ======================================================================
+ 
+ Convergence not achieved in 50 iterations!
+ 
+ Final results:
+ Total CCSD(F12*) energy [au]:                -21.478289169414
+ 
+ Dominant cluster amplitudes
+ Printing threshold:  1.00E-02
+ 
+    1.000000  Reference determinant                                     
+   -0.028883  1b -> 70b                                                 
+    0.026560  1b -> 127b                                                
+    0.017388  1b -> 163b                                                
+    0.093839  2b -> 9b                                                  
+   -0.362326  2b -> 18b                                                 
+   -0.466908  2b -> 34b                                                 
+    0.882810  2b -> 55b                                                 
+   -0.456597  2b -> 70b                                                 
+    0.014667  2b -> 86b                                                 
+    0.061355  2b -> 127b                                                
+    0.018061  2b -> 163b                                                
+    0.046318  3b -> 8b                                                  
+   -0.187910  3b -> 14b                                                 
+   -0.503176  3b -> 33b                                                 
+   -0.011839  3b -> 50b                                                 
+   -1.135155  3b -> 58b                                                 
+    0.010720  3b -> 69b                                                 
+    0.049651  3b -> 94b                                                 
+    0.020680  3b -> 130b                                                
+    0.029806  1a -> 70a                                                 
+   -0.027209  1a -> 127a                                                
+    0.017563  1a -> 163a                                                
+   -0.099923  2a -> 9a                                                  
+    0.011551  2a -> 17a                                                 
+   -0.361747  2a -> 18a                                                 
+    0.010873  2a -> 30a                                                 
+    0.341727  2a -> 34a                                                 
+    0.072711  2a -> 55a                                                 
+   -0.404719  2a -> 70a                                                 
+    0.061102  2a -> 127a                                                
+   -0.016645  2a -> 163a                                                
+   -0.032826  5a -> 7a                                                  
+    0.135606  5a -> 11a                                                 
+    0.409801  5a -> 31a                                                 
+   -0.023513  5a -> 49a                                                 
+   -1.020370  5a -> 57a                                                 
+   -0.019965  5a -> 75a                                                 
+   -0.046952  5a -> 92a                                                 
+   -0.020697  5a -> 128a                                                
+    0.032826  4a -> 6a                                                  
+    0.135606  4a -> 10a                                                 
+    0.409801  4a -> 32a                                                 
+   -0.023461  4a -> 48a                                                 
+    1.020369  4a -> 56a                                                 
+    0.019968  4a -> 76a                                                 
+   -0.046952  4a -> 93a                                                 
+   -0.020697  4a -> 129a                                                
+   -0.034829  3a -> 8a                                                  
+   -0.075119  3a -> 14a                                                 
+   -0.436176  3a -> 33a                                                 
+    0.028947  3a -> 50a                                                 
+    1.066105  3a -> 58a                                                 
+    0.029362  3a -> 77a                                                 
+   -0.043373  3a -> 94a                                                 
+   -0.020464  3a -> 130a                                                
+   -0.036941  2b 3b -> 33b 34b                                          
+    0.010733  2b 3b -> 28b 48b                                          
+    0.010734  2b 3b -> 29b 49b                                          
+   -0.018205  2b 3b -> 4b 53b                                           
+    0.012253  2b 3b -> 6b 53b                                           
+    0.016438  2b 3b -> 10b 53b                                          
+    0.068501  2b 3b -> 32b 53b                                          
+    0.010383  2b 3b -> 48b 53b                                          
+   -0.018205  2b 3b -> 5b 54b                                           
+    0.012253  2b 3b -> 7b 54b                                           
+   -0.016440  2b 3b -> 11b 54b                                          
+    0.068502  2b 3b -> 31b 54b                                          
+    0.010380  2b 3b -> 49b 54b                                          
+   -0.017740  2b 3b -> 28b 56b                                          
+   -0.019318  2b 3b -> 53b 56b                                          
+   -0.017738  2b 3b -> 29b 57b                                          
+   -0.019318  2b 3b -> 54b 57b                                          
+   -0.020105  2b 3b -> 18b 58b                                          
+    0.064694  2b 3b -> 34b 58b                                          
+    0.047640  2b 3b -> 55b 58b                                          
+    0.022005  2b 3b -> 34b 69b                                          
+    0.010818  2b 3b -> 8b 70b                                           
+   -0.178346  2b 3b -> 14b 70b                                          
+   -0.015940  2b 3b -> 33b 70b                                          
+   -0.022014  2b 3b -> 26b 73b                                          
+    0.018555  2b 3b -> 16b 75b                                          
+   -0.031129  2b 3b -> 29b 75b                                          
+    0.016568  2b 3b -> 54b 75b                                          
+    0.018555  2b 3b -> 15b 76b                                          
+   -0.031170  2b 3b -> 28b 76b                                          
+    0.016567  2b 3b -> 53b 76b                                          
+   -0.109783  2b 3b -> 30b 77b                                          
+   -0.010875  2b 3b -> 46b 82b                                          
+   -0.010889  2b 3b -> 47b 83b                                          
+   -0.205398  2b 3b -> 5b 84b                                           
+   -0.012899  2b 3b -> 7b 84b                                           
+    0.263052  2b 3b -> 11b 84b                                          
+    0.053281  2b 3b -> 31b 84b                                          
+   -0.010425  2b 3b -> 49b 84b                                          
+   -0.205397  2b 3b -> 4b 85b                                           
+   -0.012899  2b 3b -> 6b 85b                                           
+   -0.263060  2b 3b -> 10b 85b                                          
+    0.053280  2b 3b -> 32b 85b                                          
+   -0.010423  2b 3b -> 48b 85b                                          
+   -0.237489  2b 3b -> 33b 86b                                          
+    0.010083  2b 3b -> 50b 86b                                          
+   -0.014680  2b 3b -> 58b 86b                                          
+   -0.015160  2b 3b -> 4b 89b                                           
+    0.032728  2b 3b -> 6b 89b                                           
+   -0.015160  2b 3b -> 5b 90b                                           
+    0.032718  2b 3b -> 7b 90b                                           
+   -0.017841  2b 3b -> 14b 91b                                          
+   -0.010037  2b 3b -> 33b 91b                                          
+   -0.044719  2a 2b -> 70a 9b                                           
+   -0.036446  2a 2b -> 34a 18b                                          
+    0.018961  2a 2b -> 70a 18b                                          
+    0.046687  2a 2b -> 18a 34b                                          
+   -0.024979  2a 2b -> 34a 34b                                          
+   -0.060915  2a 2b -> 55a 34b                                          
+    0.016983  2a 2b -> 70a 34b                                          
+    0.046357  2a 2b -> 51a 51b                                          
+    0.055222  2a 2b -> 34a 55b                                          
+    0.041557  2a 2b -> 55a 55b                                          
+    0.025146  2a 2b -> 9a 70b                                           
+    0.018224  2a 2b -> 18a 70b                                          
+   -0.021002  2a 2b -> 70a 70b                                          
+    0.015858  3a 3b -> 34a 18b                                          
+   -0.014386  3a 3b -> 91a 18b                                          
+    0.010337  3a 3b -> 86a 30b                                          
+   -0.011998  3a 3b -> 18a 34b                                          
+    0.107988  3a 3b -> 34a 34b                                          
+    0.120803  3a 3b -> 55a 34b                                          
+   -0.048337  3a 3b -> 70a 34b                                          
+   -0.014985  3a 3b -> 91a 34b                                          
+    0.038989  3a 3b -> 51a 51b                                          
+    0.058435  3a 3b -> 34a 55b                                          
+    0.267705  3a 3b -> 55a 55b                                          
+    0.011183  3a 3b -> 86a 55b                                          
+    0.029856  3a 3b -> 34a 70b                                          
+   -0.012693  3a 3b -> 30a 86b                                          
+   -0.015054  3a 3b -> 55a 86b                                          
+   -0.012536  3a 3b -> 9a 91b                                           
+   -0.039459  3a 3b -> 17a 91b                                          
+   -0.012753  3a 3b -> 18a 91b                                          
+    0.012591  3a 3b -> 34a 91b                                          
+    0.010096  3a 3b -> 55a 91b                                          
+    0.010916  3a 3b -> 91a 91b                                          
+    0.013392  2a 2b -> 53a 28b                                          
+    0.019778  2a 2b -> 85a 28b                                          
+   -0.033643  2a 2b -> 53a 53b                                          
+   -0.154833  3a 3b -> 53a 53b                                          
+    0.010894  3a 3b -> 53a 85b                                          
+   -0.027696  3a 3b -> 15a 89b                                          
+   -0.013319  2a 2b -> 54a 29b                                          
+   -0.019683  2a 2b -> 84a 29b                                          
+    0.033646  2a 2b -> 54a 54b                                          
+    0.154833  3a 3b -> 54a 54b                                          
+   -0.010894  3a 3b -> 54a 84b                                          
+    0.027663  3a 3b -> 16a 90b                                          
+    0.046463  2a 2b -> 52a 52b                                          
+    0.038958  3a 3b -> 52a 52b                                          
+    0.034313  2a 2b -> 73a 21b                                          
+    0.011550  2a 2b -> 31a 5b                                           
+    0.048245  2a 2b -> 57a 5b                                           
+   -0.013227  2a 2b -> 92a 5b                                           
+   -0.015174  2a 2b -> 57a 7b                                           
+    0.083703  2a 2b -> 57a 11b                                          
+    0.012692  2a 2b -> 45a 23b                                          
+    0.116115  2a 2b -> 72a 23b                                          
+   -0.034109  2a 2b -> 57a 31b                                          
+   -0.014511  2a 2b -> 72a 49b                                          
+    0.057471  2a 2b -> 31a 57b                                          
+   -0.030918  3a 3b -> 75a 5b                                           
+   -0.130565  3a 3b -> 75a 11b                                          
+   -0.012795  3a 3b -> 72a 23b                                          
+   -0.012175  3a 3b -> 75a 49b                                          
+    0.030843  3a 3b -> 31a 57b                                          
+   -0.031047  3a 3b -> 31a 75b                                          
+   -0.016550  3a 3b -> 49a 75b                                          
+    0.013091  3a 3b -> 75a 75b                                          
+    0.011577  2a 2b -> 32a 4b                                           
+   -0.048492  2a 2b -> 56a 4b                                           
+   -0.013225  2a 2b -> 93a 4b                                           
+    0.015112  2a 2b -> 56a 6b                                           
+    0.083216  2a 2b -> 56a 10b                                          
+    0.019915  2a 2b -> 71a 24b                                          
+    0.034059  2a 2b -> 56a 32b                                          
+    0.057379  2a 2b -> 32a 56b                                          
+    0.030914  3a 3b -> 76a 4b                                           
+   -0.130558  3a 3b -> 76a 10b                                          
+    0.012175  3a 3b -> 76a 48b                                          
+    0.030843  3a 3b -> 32a 56b                                          
+   -0.031036  3a 3b -> 32a 76b                                          
+   -0.016554  3a 3b -> 48a 76b                                          
+   -0.013090  3a 3b -> 76a 76b                                          
+   -0.042446  2a 2b -> 74a 22b                                          
+    0.023816  2a 2b -> 58a 33b                                          
+    0.010882  2a 2b -> 61a 33b                                          
+    0.016817  2a 2b -> 69a 33b                                          
+    0.038726  2a 2b -> 14a 58b                                          
+   -0.029960  2a 2b -> 33a 58b                                          
+   -0.040285  2a 2b -> 58a 58b                                          
+   -0.010397  2a 2b -> 69a 58b                                          
+    0.021175  2a 2b -> 33a 69b                                          
+    0.016008  3a 3b -> 58a 14b                                          
+    0.030590  3a 3b -> 33a 33b                                          
+    0.060097  3a 3b -> 58a 33b                                          
+    0.058296  3a 3b -> 77a 33b                                          
+    0.023671  3a 3b -> 94a 33b                                          
+   -0.026196  3a 3b -> 58a 50b                                          
+    0.016969  3a 3b -> 77a 50b                                          
+   -0.014322  3a 3b -> 14a 58b                                          
+   -0.067436  3a 3b -> 33a 58b                                          
+    0.093440  3a 3b -> 50a 58b                                          
+    0.103613  3a 3b -> 58a 58b                                          
+    0.058433  3a 3b -> 33a 77b                                          
+    0.019558  3a 3b -> 50a 77b                                          
+   -0.014638  3a 3b -> 77a 77b                                          
+   -0.014482  3a 3b -> 14a 94b                                          
+   -0.022636  3a 3b -> 33a 94b                                          
+    0.023737  4a 3b -> 82a 28b                                          
+   -0.070174  4a 3b -> 34a 53b                                          
+   -0.194086  4a 3b -> 55a 53b                                          
+    0.010933  4a 3b -> 70a 53b                                          
+    0.011445  4a 3b -> 55a 85b                                          
+    0.016950  4a 3b -> 12a 89b                                          
+   -0.011941  4a 3b -> 89a 18b                                          
+   -0.010599  4a 3b -> 85a 30b                                          
+    0.094882  4a 3b -> 53a 34b                                          
+   -0.011514  4a 3b -> 89a 34b                                          
+   -0.010209  4a 3b -> 53a 51b                                          
+   -0.012424  4a 3b -> 28a 55b                                          
+   -0.088027  4a 3b -> 53a 55b                                          
+   -0.010179  4a 3b -> 54a 52b                                          
+    0.023733  4a 3b -> 83a 29b                                          
+   -0.013689  4a 3b -> 13a 90b                                          
+   -0.012848  4a 3b -> 73a 11b                                          
+   -0.013378  4a 3b -> 73a 31b                                          
+   -0.010694  4a 3b -> 73a 49b                                          
+    0.010225  4a 3b -> 57a 47b                                          
+   -0.025022  4a 3b -> 31a 73b                                          
+    0.012518  4a 3b -> 56a 14b                                          
+   -0.021992  4a 3b -> 32a 33b                                          
+    0.049594  4a 3b -> 56a 33b                                          
+    0.039452  4a 3b -> 76a 33b                                          
+    0.019324  4a 3b -> 93a 33b                                          
+    0.010223  4a 3b -> 56a 46b                                          
+    0.011640  4a 3b -> 10a 58b                                          
+    0.059071  4a 3b -> 32a 58b                                          
+    0.081631  4a 3b -> 56a 58b                                          
+    0.025041  4a 3b -> 32a 74b                                          
+    0.019947  4a 3b -> 32a 77b                                          
+    0.017552  4a 3b -> 32a 94b                                          
+    0.019391  4a 3b -> 74a 10b                                          
+    0.021389  4a 3b -> 77a 10b                                          
+   -0.013212  4a 3b -> 74a 32b                                          
+   -0.051015  4a 3b -> 58a 48b                                          
+   -0.010694  4a 3b -> 74a 48b                                          
+   -0.072460  4a 3b -> 33a 56b                                          
+    0.037928  4a 3b -> 33a 76b                                          
+   -0.023739  5a 3b -> 82a 29b                                          
+   -0.070172  5a 3b -> 34a 54b                                          
+   -0.194076  5a 3b -> 55a 54b                                          
+    0.010933  5a 3b -> 70a 54b                                          
+    0.011445  5a 3b -> 55a 84b                                          
+   -0.012577  5a 3b -> 12a 90b                                          
+    0.010197  5a 3b -> 53a 52b                                          
+   -0.011940  5a 3b -> 90a 18b                                          
+    0.010599  5a 3b -> 84a 30b                                          
+   -0.094883  5a 3b -> 54a 34b                                          
+   -0.011512  5a 3b -> 90a 34b                                          
+   -0.010179  5a 3b -> 54a 51b                                          
+   -0.012423  5a 3b -> 29a 55b                                          
+    0.087981  5a 3b -> 54a 55b                                          
+    0.023738  5a 3b -> 83a 28b                                          
+   -0.014608  5a 3b -> 13a 89b                                          
+    0.013679  5a 3b -> 73a 10b                                          
+   -0.013362  5a 3b -> 73a 32b                                          
+   -0.010697  5a 3b -> 73a 48b                                          
+   -0.012518  5a 3b -> 57a 14b                                          
+   -0.021992  5a 3b -> 31a 33b                                          
+   -0.049594  5a 3b -> 57a 33b                                          
+   -0.039432  5a 3b -> 75a 33b                                          
+    0.019324  5a 3b -> 92a 33b                                          
+    0.010224  5a 3b -> 57a 46b                                          
+    0.011640  5a 3b -> 11a 58b                                          
+    0.059066  5a 3b -> 31a 58b                                          
+   -0.081629  5a 3b -> 57a 58b                                          
+   -0.025034  5a 3b -> 31a 74b                                          
+    0.019942  5a 3b -> 31a 77b                                          
+    0.017552  5a 3b -> 31a 94b                                          
+   -0.010225  5a 3b -> 56a 47b                                          
+   -0.025023  5a 3b -> 32a 73b                                          
+   -0.021389  5a 3b -> 77a 11b                                          
+    0.013463  5a 3b -> 74a 31b                                          
+   -0.051024  5a 3b -> 58a 49b                                          
+    0.010697  5a 3b -> 74a 49b                                          
+   -0.072459  5a 3b -> 33a 57b                                          
+    0.037913  5a 3b -> 33a 75b                                          
+    0.035074  5a 2b -> 51a 5b                                           
+   -0.016240  5a 2b -> 55a 5b                                           
+   -0.058521  5a 2b -> 86a 5b                                           
+    0.027837  5a 2b -> 87a 5b                                           
+    0.020688  5a 2b -> 91a 5b                                           
+   -0.014276  5a 2b -> 51a 7b                                           
+    0.011420  5a 2b -> 55a 7b                                           
+   -0.013418  5a 2b -> 70a 7b                                           
+   -0.064005  5a 2b -> 87a 7b                                           
+    0.029593  5a 2b -> 51a 11b                                          
+   -0.015611  5a 2b -> 55a 11b                                          
+    0.081317  5a 2b -> 82a 11b                                          
+    0.156198  5a 2b -> 86a 11b                                          
+    0.022669  5a 2b -> 87a 11b                                          
+    0.011686  5a 2b -> 91a 11b                                          
+   -0.044731  5a 2b -> 34a 31b                                          
+   -0.088535  5a 2b -> 51a 31b                                          
+    0.047220  5a 2b -> 55a 31b                                          
+    0.019957  5a 2b -> 86a 31b                                          
+   -0.013302  5a 2b -> 87a 31b                                          
+    0.010512  5a 2b -> 82a 49b                                          
+    0.026633  5a 2b -> 27a 57b                                          
+    0.016277  5a 2b -> 30a 57b                                          
+   -0.054350  5a 2b -> 34a 57b                                          
+   -0.030651  5a 2b -> 51a 57b                                          
+    0.015376  5a 2b -> 55a 57b                                          
+    0.011492  5a 2b -> 12a 72b                                          
+   -0.018559  5a 2b -> 27a 72b                                          
+    0.013026  5a 2b -> 80a 47b                                          
+    0.021001  5a 2b -> 28a 73b                                          
+    0.027988  5a 2b -> 90a 14b                                          
+    0.019457  5a 2b -> 54a 33b                                          
+    0.013005  5a 2b -> 81a 46b                                          
+    0.022776  5a 2b -> 29a 58b                                          
+    0.033687  5a 2b -> 54a 58b                                          
+    0.021060  5a 2b -> 29a 74b                                          
+    0.035013  5a 2b -> 52a 4b                                           
+    0.027828  5a 2b -> 88a 4b                                           
+   -0.014267  5a 2b -> 52a 6b                                           
+   -0.064044  5a 2b -> 88a 6b                                           
+   -0.029574  5a 2b -> 52a 10b                                          
+    0.081352  5a 2b -> 83a 10b                                          
+   -0.022658  5a 2b -> 88a 10b                                          
+   -0.088608  5a 2b -> 52a 32b                                          
+   -0.013301  5a 2b -> 88a 32b                                          
+   -0.010551  5a 2b -> 83a 48b                                          
+   -0.026682  5a 2b -> 26a 56b                                          
+   -0.030666  5a 2b -> 52a 56b                                          
+   -0.011491  5a 2b -> 13a 71b                                          
+    0.018557  5a 2b -> 26a 71b                                          
+   -0.049144  5a 2b -> 73a 15b                                          
+   -0.027577  5a 2b -> 47a 28b                                          
+    0.157688  5a 2b -> 73a 28b                                          
+   -0.016549  5a 2b -> 117a 28b                                         
+   -0.037993  5a 2b -> 73a 53b                                          
+    0.021312  5a 2b -> 72a 12b                                          
+   -0.015167  5a 2b -> 75a 17b                                          
+    0.013704  5a 2b -> 45a 27b                                          
+    0.069523  5a 2b -> 72a 27b                                          
+    0.035016  5a 2b -> 72a 30b                                          
+   -0.027298  5a 2b -> 31a 34b                                          
+   -0.094139  5a 2b -> 57a 34b                                          
+    0.013951  5a 2b -> 92a 34b                                          
+   -0.024786  5a 2b -> 72a 51b                                          
+    0.039067  5a 2b -> 57a 55b                                          
+    0.029017  5a 2b -> 7a 70b                                           
+   -0.047690  5a 2b -> 11a 70b                                          
+    0.037275  5a 2b -> 31a 82b                                          
+    0.020597  5a 2b -> 7a 87b                                           
+   -0.010753  5a 2b -> 11a 127b                                         
+   -0.021455  5a 2b -> 71a 13b                                          
+    0.013623  5a 2b -> 44a 26b                                          
+   -0.069442  5a 2b -> 71a 26b                                          
+   -0.024634  5a 2b -> 71a 52b                                          
+    0.037376  5a 2b -> 32a 83b                                          
+    0.020594  5a 2b -> 6a 88b                                           
+    0.049148  5a 2b -> 74a 16b                                          
+   -0.010860  5a 2b -> 77a 16b                                          
+    0.027577  5a 2b -> 46a 29b                                          
+   -0.157691  5a 2b -> 74a 29b                                          
+    0.012288  5a 2b -> 77a 29b                                          
+    0.016550  5a 2b -> 118a 29b                                         
+    0.037994  5a 2b -> 74a 54b                                          
+    0.012936  5a 2b -> 58a 84b                                          
+   -0.035031  4a 2b -> 51a 4b                                           
+   -0.016237  4a 2b -> 55a 4b                                           
+   -0.058525  4a 2b -> 86a 4b                                           
+   -0.027830  4a 2b -> 87a 4b                                           
+    0.020687  4a 2b -> 91a 4b                                           
+    0.014270  4a 2b -> 51a 6b                                           
+    0.011419  4a 2b -> 55a 6b                                           
+   -0.013415  4a 2b -> 70a 6b                                           
+    0.064033  4a 2b -> 87a 6b                                           
+    0.029574  4a 2b -> 51a 10b                                          
+    0.015610  4a 2b -> 55a 10b                                          
+    0.081255  4a 2b -> 82a 10b                                          
+   -0.156206  4a 2b -> 86a 10b                                          
+    0.022657  4a 2b -> 87a 10b                                          
+   -0.011685  4a 2b -> 91a 10b                                          
+   -0.044733  4a 2b -> 34a 32b                                          
+    0.088586  4a 2b -> 51a 32b                                          
+    0.047223  4a 2b -> 55a 32b                                          
+    0.019955  4a 2b -> 86a 32b                                          
+    0.013302  4a 2b -> 87a 32b                                          
+   -0.010533  4a 2b -> 82a 48b                                          
+   -0.026666  4a 2b -> 27a 56b                                          
+    0.016273  4a 2b -> 30a 56b                                          
+   -0.054351  4a 2b -> 34a 56b                                          
+    0.030660  4a 2b -> 51a 56b                                          
+    0.015377  4a 2b -> 55a 56b                                          
+    0.011492  4a 2b -> 12a 71b                                          
+   -0.018541  4a 2b -> 27a 71b                                          
+    0.027985  4a 2b -> 89a 14b                                          
+   -0.019457  4a 2b -> 53a 33b                                          
+    0.013018  4a 2b -> 80a 46b                                          
+    0.022812  4a 2b -> 28a 58b                                          
+   -0.033696  4a 2b -> 53a 58b                                          
+   -0.021053  4a 2b -> 28a 74b                                          
+   -0.013039  4a 2b -> 81a 47b                                          
+    0.021015  4a 2b -> 29a 73b                                          
+    0.035028  4a 2b -> 52a 5b                                           
+    0.027831  4a 2b -> 88a 5b                                           
+   -0.014269  4a 2b -> 52a 7b                                           
+   -0.064035  4a 2b -> 88a 7b                                           
+    0.029579  4a 2b -> 52a 11b                                          
+   -0.081330  4a 2b -> 83a 11b                                          
+    0.022660  4a 2b -> 88a 11b                                          
+   -0.088592  4a 2b -> 52a 31b                                          
+   -0.013302  4a 2b -> 88a 31b                                          
+   -0.010543  4a 2b -> 83a 49b                                          
+   -0.026669  4a 2b -> 26a 57b                                          
+   -0.030662  4a 2b -> 52a 57b                                          
+    0.011492  4a 2b -> 13a 72b                                          
+   -0.018539  4a 2b -> 26a 72b                                          
+   -0.049135  4a 2b -> 73a 16b                                          
+   -0.027572  4a 2b -> 47a 29b                                          
+    0.158065  4a 2b -> 73a 29b                                          
+   -0.016545  4a 2b -> 117a 29b                                         
+   -0.037983  4a 2b -> 73a 54b                                          
+    0.021558  4a 2b -> 72a 13b                                          
+    0.013567  4a 2b -> 45a 26b                                          
+    0.070271  4a 2b -> 72a 26b                                          
+    0.024528  4a 2b -> 72a 52b                                          
+    0.037309  4a 2b -> 31a 83b                                          
+   -0.020598  4a 2b -> 7a 88b                                           
+    0.021415  4a 2b -> 71a 12b                                          
+    0.015170  4a 2b -> 76a 17b                                          
+   -0.013649  4a 2b -> 44a 27b                                          
+    0.070351  4a 2b -> 71a 27b                                          
+    0.011687  4a 2b -> 71a 30b                                          
+   -0.027297  4a 2b -> 32a 34b                                          
+    0.094144  4a 2b -> 56a 34b                                          
+    0.013951  4a 2b -> 93a 34b                                          
+   -0.024680  4a 2b -> 71a 51b                                          
+   -0.039064  4a 2b -> 56a 55b                                          
+   -0.029017  4a 2b -> 6a 70b                                           
+   -0.047689  4a 2b -> 10a 70b                                          
+   -0.037343  4a 2b -> 32a 82b                                          
+    0.020598  4a 2b -> 6a 87b                                           
+   -0.010753  4a 2b -> 10a 127b                                         
+   -0.049139  4a 2b -> 74a 15b                                          
+   -0.010860  4a 2b -> 77a 15b                                          
+   -0.027573  4a 2b -> 46a 28b                                          
+    0.157936  4a 2b -> 74a 28b                                          
+    0.012297  4a 2b -> 77a 28b                                          
+   -0.016547  4a 2b -> 118a 28b                                         
+   -0.037992  4a 2b -> 74a 53b                                          
+    0.012902  4a 2b -> 58a 85b                                          
+    0.070199  2a 3b -> 91a 8b                                           
+    0.013815  2a 3b -> 70a 14b                                          
+   -0.029808  2a 3b -> 34a 33b                                          
+   -0.011651  2a 3b -> 51a 46b                                          
+   -0.014304  2a 3b -> 55a 50b                                          
+   -0.032175  2a 3b -> 18a 58b                                          
+    0.042369  2a 3b -> 34a 58b                                          
+   -0.019821  2a 3b -> 70a 58b                                          
+   -0.042681  2a 3b -> 18a 77b                                          
+   -0.017471  2a 3b -> 30a 77b                                          
+    0.015451  2a 3b -> 34a 94b                                          
+   -0.014809  3a 2b -> 91a 8b                                           
+   -0.051378  3a 2b -> 70a 14b                                          
+    0.042438  3a 2b -> 91a 14b                                          
+    0.010852  3a 2b -> 30a 50b                                          
+   -0.025038  3a 2b -> 30a 58b                                          
+   -0.116677  3a 2b -> 34a 58b                                          
+   -0.052193  3a 2b -> 55a 58b                                          
+    0.016292  3a 2b -> 34a 69b                                          
+   -0.021559  3a 2b -> 17a 77b                                          
+   -0.098087  3a 2b -> 30a 77b                                          
+   -0.010313  3a 2b -> 55a 77b                                          
+   -0.013545  3a 2b -> 34a 94b                                          
+   -0.020504  2a 3b -> 53a 4b                                           
+   -0.018927  2a 3b -> 89a 6b                                           
+    0.016252  2a 3b -> 53a 10b                                          
+    0.038177  2a 3b -> 53a 32b                                          
+   -0.013400  2a 3b -> 53a 48b                                          
+    0.013233  2a 3b -> 28a 56b                                          
+    0.036908  3a 2b -> 53a 4b                                           
+   -0.027617  3a 2b -> 89a 4b                                           
+   -0.014528  3a 2b -> 53a 6b                                           
+    0.126542  3a 2b -> 89a 6b                                           
+   -0.028500  3a 2b -> 53a 10b                                          
+    0.106605  3a 2b -> 85a 10b                                          
+    0.022033  3a 2b -> 89a 10b                                          
+   -0.082572  3a 2b -> 53a 32b                                          
+    0.013012  3a 2b -> 89a 32b                                          
+    0.018945  3a 2b -> 28a 56b                                          
+   -0.027123  3a 2b -> 53a 56b                                          
+    0.105558  3a 2b -> 28a 76b                                          
+    0.020504  2a 3b -> 54a 5b                                           
+   -0.018927  2a 3b -> 90a 7b                                           
+    0.016258  2a 3b -> 54a 11b                                          
+   -0.038177  2a 3b -> 54a 31b                                          
+    0.013399  2a 3b -> 54a 49b                                          
+    0.013234  2a 3b -> 29a 57b                                          
+   -0.036907  3a 2b -> 54a 5b                                           
+   -0.027617  3a 2b -> 90a 5b                                           
+    0.014528  3a 2b -> 54a 7b                                           
+    0.126543  3a 2b -> 90a 7b                                           
+   -0.028499  3a 2b -> 54a 11b                                          
+    0.106608  3a 2b -> 84a 11b                                          
+   -0.022033  3a 2b -> 90a 11b                                          
+    0.082574  3a 2b -> 54a 31b                                          
+    0.013011  3a 2b -> 90a 31b                                          
+    0.018947  3a 2b -> 29a 57b                                          
+    0.027124  3a 2b -> 54a 57b                                          
+    0.105493  3a 2b -> 29a 75b                                          
+   -0.011654  2a 3b -> 52a 47b                                          
+   -0.010909  2a 3b -> 73a 26b                                          
+    0.075423  3a 2b -> 73a 26b                                          
+   -0.012207  3a 2b -> 73a 52b                                          
+    0.016157  2a 3b -> 57a 29b                                          
+   -0.017447  2a 3b -> 75a 29b                                          
+   -0.031518  2a 3b -> 57a 54b                                          
+    0.017480  3a 2b -> 75a 16b                                          
+    0.011096  3a 2b -> 49a 29b                                          
+   -0.017713  3a 2b -> 75a 29b                                          
+    0.027788  3a 2b -> 75a 54b                                          
+    0.013287  3a 2b -> 7a 90b                                           
+   -0.016156  2a 3b -> 56a 28b                                          
+    0.017448  2a 3b -> 76a 28b                                          
+    0.031519  2a 3b -> 56a 53b                                          
+   -0.017480  3a 2b -> 76a 15b                                          
+    0.011096  3a 2b -> 48a 28b                                          
+    0.017712  3a 2b -> 76a 28b                                          
+   -0.027788  3a 2b -> 76a 53b                                          
+   -0.013288  3a 2b -> 6a 89b                                           
+   -0.010906  2a 3b -> 74a 27b                                          
+   -0.015698  2a 3b -> 58a 30b                                          
+   -0.105638  2a 3b -> 58a 34b                                          
+   -0.010312  2a 3b -> 94a 34b                                          
+   -0.010773  2a 3b -> 58a 55b                                          
+    0.066974  2a 3b -> 14a 70b                                          
+    0.010927  3a 1b -> 14a 70b                                          
+    0.075040  3a 2b -> 74a 27b                                          
+   -0.074731  3a 2b -> 77a 30b                                          
+    0.023769  3a 2b -> 14a 34b                                          
+    0.032647  3a 2b -> 33a 34b                                          
+    0.047646  3a 2b -> 58a 34b                                          
+    0.045557  3a 2b -> 69a 34b                                          
+    0.015383  3a 2b -> 94a 34b                                          
+    0.012220  3a 2b -> 74a 51b                                          
+   -0.028548  3a 2b -> 14a 55b                                          
+   -0.032389  3a 2b -> 58a 55b                                          
+    0.143976  3a 2b -> 8a 70b                                           
+    0.333813  3a 2b -> 14a 70b                                          
+   -0.043800  3a 2b -> 33a 70b                                          
+   -0.042187  3a 2b -> 58a 70b                                          
+    0.010111  3a 2b -> 94a 70b                                          
+    0.027916  3a 2b -> 33a 86b                                          
+   -0.023039  3a 2b -> 8a 91b                                           
+   -0.034297  3a 2b -> 14a 91b                                          
+    0.059130  3a 2b -> 14a 127b                                         
+    0.016796  3a 4a -> 32a 33a                                          
+    0.021073  3a 4a -> 30a 53a                                          
+   -0.012036  3a 4a -> 34a 53a                                          
+    0.045889  3a 4a -> 51a 53a                                          
+    0.045890  3a 4a -> 52a 54a                                          
+    0.020896  3a 4a -> 28a 55a                                          
+    0.187914  3a 4a -> 53a 55a                                          
+    0.040481  3a 4a -> 33a 56a                                          
+    0.044073  3a 4a -> 32a 58a                                          
+    0.065547  3a 4a -> 56a 58a                                          
+    0.017561  3a 4a -> 31a 73a                                          
+    0.017609  3a 4a -> 32a 74a                                          
+    0.012605  3a 4a -> 55a 89a                                          
+    0.013466  3a 4a -> 15a 91a                                          
+   -0.012850  3a 4a -> 53a 91a                                          
+    0.015304  3a 4a -> 33a 93a                                          
+    0.014731  3a 4a -> 32a 94a                                          
+    0.016796  3a 5a -> 31a 33a                                          
+   -0.045889  3a 5a -> 52a 53a                                          
+   -0.021074  3a 5a -> 30a 54a                                          
+    0.012036  3a 5a -> 34a 54a                                          
+    0.045889  3a 5a -> 51a 54a                                          
+    0.020896  3a 5a -> 29a 55a                                          
+   -0.187915  3a 5a -> 54a 55a                                          
+   -0.040481  3a 5a -> 33a 57a                                          
+    0.044073  3a 5a -> 31a 58a                                          
+   -0.065548  3a 5a -> 57a 58a                                          
+    0.017571  3a 5a -> 32a 73a                                          
+   -0.017552  3a 5a -> 31a 74a                                          
+    0.012605  3a 5a -> 55a 90a                                          
+   -0.013540  3a 5a -> 16a 91a                                          
+    0.012850  3a 5a -> 54a 91a                                          
+    0.015304  3a 5a -> 33a 92a                                          
+    0.014731  3a 5a -> 31a 94a                                          
+   -0.016361  4a 5a -> 31a 32a                                          
+    0.016904  4a 5a -> 26a 51a                                          
+    0.016904  4a 5a -> 27a 52a                                          
+    0.037010  4a 5a -> 51a 52a                                          
+    0.023772  4a 5a -> 29a 53a                                          
+    0.023772  4a 5a -> 28a 54a                                          
+    0.549395  4a 5a -> 53a 54a                                          
+    0.041774  4a 5a -> 31a 56a                                          
+    0.041774  4a 5a -> 32a 57a                                          
+    0.063637  4a 5a -> 56a 57a                                          
+   -0.010022  4a 5a -> 71a 72a                                          
+    0.011528  4a 5a -> 35a 78a                                          
+    0.011528  4a 5a -> 36a 79a                                          
+   -0.017787  4a 5a -> 16a 89a                                          
+    0.018251  4a 5a -> 54a 89a                                          
+   -0.017731  4a 5a -> 15a 90a                                          
+    0.018251  4a 5a -> 53a 90a                                          
+   -0.014706  4a 5a -> 32a 92a                                          
+    0.014706  4a 5a -> 31a 93a                                          
+   -0.043500  2a 5a -> 31a 34a                                          
+    0.018041  2a 5a -> 45a 51a                                          
+   -0.018040  2a 5a -> 44a 52a                                          
+   -0.018080  2a 5a -> 47a 53a                                          
+   -0.018080  2a 5a -> 46a 54a                                          
+    0.011016  2a 5a -> 50a 54a                                          
+   -0.018745  2a 5a -> 49a 55a                                          
+    0.018220  2a 5a -> 26a 56a                                          
+    0.028229  2a 5a -> 52a 56a                                          
+   -0.017939  2a 5a -> 18a 57a                                          
+    0.018220  2a 5a -> 27a 57a                                          
+    0.011518  2a 5a -> 30a 57a                                          
+   -0.080813  2a 5a -> 34a 57a                                          
+   -0.028230  2a 5a -> 51a 57a                                          
+    0.014497  2a 5a -> 55a 57a                                          
+   -0.011390  2a 5a -> 29a 58a                                          
+   -0.021938  2a 5a -> 54a 58a                                          
+    0.012030  2a 5a -> 7a 70a                                           
+    0.011361  2a 5a -> 31a 70a                                          
+    0.010408  2a 5a -> 57a 70a                                          
+   -0.081198  2a 5a -> 7a 87a                                           
+   -0.011117  2a 5a -> 11a 87a                                          
+    0.081206  2a 5a -> 6a 88a                                           
+   -0.011117  2a 5a -> 10a 88a                                          
+   -0.043500  2a 4a -> 32a 34a                                          
+   -0.018040  2a 4a -> 44a 51a                                          
+   -0.018040  2a 4a -> 45a 52a                                          
+   -0.018080  2a 4a -> 46a 53a                                          
+   -0.011016  2a 4a -> 50a 53a                                          
+    0.018080  2a 4a -> 47a 54a                                          
+   -0.018748  2a 4a -> 48a 55a                                          
+    0.017939  2a 4a -> 18a 56a                                          
+    0.018220  2a 4a -> 27a 56a                                          
+   -0.011518  2a 4a -> 30a 56a                                          
+    0.080816  2a 4a -> 34a 56a                                          
+   -0.028229  2a 4a -> 51a 56a                                          
+   -0.014497  2a 4a -> 55a 56a                                          
+   -0.018220  2a 4a -> 26a 57a                                          
+   -0.028229  2a 4a -> 52a 57a                                          
+   -0.011392  2a 4a -> 28a 58a                                          
+    0.021938  2a 4a -> 53a 58a                                          
+   -0.012027  2a 4a -> 6a 70a                                           
+    0.011361  2a 4a -> 32a 70a                                          
+   -0.010408  2a 4a -> 56a 70a                                          
+   -0.081192  2a 4a -> 6a 87a                                           
+    0.011120  2a 4a -> 10a 87a                                          
+   -0.081184  2a 4a -> 7a 88a                                           
+   -0.011120  2a 4a -> 11a 88a                                          
+    0.015765  2a 3a -> 14a 34a                                          
+    0.041679  2a 3a -> 33a 34a                                          
+    0.011761  2a 3a -> 46a 51a                                          
+   -0.011745  2a 3a -> 47a 52a                                          
+   -0.019546  2a 3a -> 48a 53a                                          
+    0.019543  2a 3a -> 49a 54a                                          
+    0.022322  2a 3a -> 50a 55a                                          
+   -0.016162  2a 3a -> 28a 56a                                          
+    0.029277  2a 3a -> 53a 56a                                          
+    0.016162  2a 3a -> 29a 57a                                          
+    0.029276  2a 3a -> 54a 57a                                          
+    0.022625  2a 3a -> 18a 58a                                          
+    0.019009  2a 3a -> 30a 58a                                          
+    0.076332  2a 3a -> 34a 58a                                          
+    0.029065  2a 3a -> 55a 58a                                          
+    0.050469  2a 3a -> 14a 70a                                          
+   -0.013692  2a 3a -> 33a 70a                                          
+   -0.012372  2a 3a -> 58a 70a                                          
+    0.021122  2a 3a -> 18a 77a                                          
+   -0.010923  2a 3a -> 14a 91a                                          
+ 
+ ************************ 2026-12-01 02:53:19 *************************
+                      Normal termination of mrcc.
+ **********************************************************************
+Program finished with exit code 0 at: Tue 01 Dec 2026 02:53:19 AM EST
